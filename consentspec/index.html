@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConsentSpec — Google Consent Mode v2 CI, Hosted Audit API &amp; MCP Server</title>
+  <meta name="description" content="Automated Google Consent Mode v2 (gcs/gcd), GA4, and Meta Pixel contract verification. Open-source MIT CLI + Agency Pro Hosted API & MCP Server.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">CS</span>
+        <span>ConsentSpec</span>
+      </a>
+      <nav class="nav-links">
+        <a class="hide-sm" href="#api-mcp">API &amp; MCP</a>
+        <a class="hide-sm" href="#pricing">Pricing</a>
+        <a href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">GitHub (MIT)</a>
+        <button class="btn btn-primary btn-sm"
+          data-cta="nav_early_access"
+          data-plan="agency_pro_monthly"
+          data-price="$49/mo"
+          data-feature="Hosted Audit API (EU Nodes) + MCP Server">
+          Request Early Access
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <div class="pill">Open-Source MIT Core · Agency Pro Early Access</div>
+        <h1>Verify Google Consent Mode v2 via CLI, Hosted API, or MCP Server.</h1>
+        <p class="hero-sub">
+          Stop discovering broken <code>gcs</code>/<code>gcd</code> flags or pre-consent Meta Pixel leaks after client campaigns lose attribution. Run deterministic Playwright contract checks in CI — or call our EU-hosted Audit API and MCP Server straight from Claude, Cursor, or GitHub Actions.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary"
+            data-cta="hero_api_mcp"
+            data-plan="agency_pro_monthly"
+            data-price="$49/mo"
+            data-feature="Hosted Audit API (EU Nodes) + MCP Server">
+            Request API &amp; MCP Early Access ($49/mo)
+          </button>
+          <a class="btn btn-secondary" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">
+            Inspect Open-Source CLI
+          </a>
+        </div>
+        <div class="hero-note">
+          Early Access validation — <strong>no credit card required today</strong>. Tell us which integration you need most to lock Founding Agency pricing.
+        </div>
+      </div>
+
+      <div class="terminal" aria-label="Interactive API and MCP examples">
+        <div class="terminal-bar">
+          <div class="tabs" role="tablist">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab="mcp">MCP Server</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="api">Hosted API</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="cli">MIT CLI</button>
+          </div>
+          <span>EU-West · Playwright</span>
+        </div>
+
+        <pre data-panel="mcp"><span class="k-dim">// Claude / Cursor / Agent MCP Tool Call</span>
+{
+  <span class="k-key">"tool"</span>: "consentspec.audit_site",
+  <span class="k-key">"arguments"</span>: {
+    <span class="k-key">"url"</span>: "https://shop.client-domain.eu",
+    <span class="k-key">"region"</span>: "eu-de",
+    <span class="k-key">"cmp"</span>: "auto",
+    <span class="k-key">"report"</span>: "whitelabel_pdf"
+  }
+}
+
+<span class="k-ok">✓ pre_consent:</span>  gcd=13p3p3p2p5 (all denied)
+<span class="k-ok">✓ after_reject:</span> 0 Meta Pixel hits · 0 PII leaks
+<span class="k-bad">✗ after_accept:</span> purchase missing event_id (CAPI dedup)</pre>
+
+        <pre data-panel="api" hidden><span class="k-dim"># Zero Playwright setup · EU residential/DC runner</span>
+curl -X POST https://api.consentspec.dev/v1/audits \
+  -H "Authorization: Bearer $CONSENTSPEC_API_KEY" \
+  -d '{
+    "url": "https://shop.client-domain.eu",
+    "region": "eu-de",
+    "funnel": ["pdp", "add_to_cart", "checkout"]
+  }'
+
+<span class="k-ok">→ 200 OK</span>  { "status": "FAIL", "grade": "C",
+  "pdf_url": "https://reports.../audit-2026-12.pdf" }</pre>
+
+        <pre data-panel="cli" hidden><span class="k-dim"># Free MIT Core on GitHub (single URL, local browser)</span>
+git clone https://github.com/twtschi/consentspec
+npm install &amp;&amp; npm run build
+npx consentspec run --spec ./consentspec.yml
+
+<span class="k-ok">✓</span> Decodes gcs/gcd 9-char state vectors
+<span class="k-ok">✓</span> Pre / Reject / Accept 3-state verification</pre>
+      </div>
+    </section>
+
+    <section id="api-mcp" class="section-alt">
+      <div class="container">
+        <h2>Why agencies ask for Hosted API &amp; MCP on top of the CLI</h2>
+        <p class="section-lead">
+          The MIT CLI works great for one repo on your laptop. Managing 10–50 client storefronts breaks down when every repo needs Playwright binaries, EU proxies, and 40+ shifting CMP selectors.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge-tag">Hosted Audit API</span>
+            <h3>EU Runners, Zero Playwright Maintenance</h3>
+            <p>Trigger real three-state consent audits from GitHub Actions, GitLab CI, or n8n via one REST endpoint. No Docker image bloat, no broken CMP selectors across client repos.</p>
+          </article>
+          <article class="card">
+            <span class="badge-tag">Remote MCP Server</span>
+            <h3>Audit Client Sites Inside Claude &amp; Cursor</h3>
+            <p>Connect ConsentSpec MCP once. Ask your AI assistant to inspect a client URL, decode raw <code>gcd</code> strings, detect pre-consent GA4/Meta leaks, and draft exact GTM fixes.</p>
+          </article>
+          <article class="card">
+            <span class="badge-tag">Client Deliverables</span>
+            <h3>Whitelabel PDF &amp; Baseline Diff</h3>
+            <p>Export agency-branded HTML/PDF reports with screenshots and plain-English compliance tables, plus automated regression diffs across 42+ CMPs (including Shadow DOM &amp; iframes).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <h2>Simple pricing built for analytics agencies</h2>
+        <p class="section-lead">
+          Keep the MIT CLI free forever. Request Early Access on the Pro plan that matches how your team works — no charge until we onboard you.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <span class="badge-tag">Open Source</span>
+            <h3>Core CLI</h3>
+            <div class="price">$0 <span>/ forever (MIT)</span></div>
+            <ul class="feature-list">
+              <li>Single-URL local Playwright audits</li>
+              <li><code>gcs</code> / <code>gcd</code> 9-char packet decoder</li>
+              <li>Pre / Reject / Accept 3-state assertions</li>
+              <li>JSON &amp; exit-code CI output</li>
+            </ul>
+            <a class="btn btn-secondary" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">
+              Use Free on GitHub
+            </a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="badge-tag">Most Popular · Early Access</span>
+            <h3>Agency Pro (API + MCP)</h3>
+            <div class="price">$49 <span>/ month</span></div>
+            <ul class="feature-list">
+              <li><strong>Hosted Audit API</strong> with EU nodes (Frankfurt / Dublin)</li>
+              <li><strong>Remote MCP Server</strong> for Claude, Cursor &amp; AI agents</li>
+              <li>42+ managed CMP definitions (Shadow DOM / iframes)</li>
+              <li>Whitelabel client PDF/HTML reports &amp; Baseline Diff</li>
+              <li>Official GitHub Action + PII &amp; Meta CAPI dedup checks</li>
+            </ul>
+            <button class="btn btn-primary"
+              data-cta="pricing_pro_monthly"
+              data-plan="agency_pro_monthly"
+              data-price="$49/mo"
+              data-feature="Hosted Audit API (EU Nodes) + MCP Server">
+              Request Agency Pro ($49/mo)
+            </button>
+          </div>
+
+          <div class="price-card">
+            <span class="badge-tag">Founding Cohort</span>
+            <h3>Founding Agency Annual</h3>
+            <div class="price">$299 <span>/ year</span></div>
+            <ul class="feature-list">
+              <li>Everything in Agency Pro (save 49% vs monthly)</li>
+              <li>Locked renewal rate for life</li>
+              <li>Priority 72-hour CMP selector break-fix SLA</li>
+              <li>Direct Slack/Email onboarding with the maintainer</li>
+            </ul>
+            <button class="btn btn-dark"
+              data-cta="pricing_founding_annual"
+              data-plan="founding_agency_annual"
+              data-price="$299/yr"
+              data-feature="Founding Annual + 72h CMP Fix SLA">
+              Lock Founding Rate ($299/yr)
+            </button>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          <strong>Transparent Early Access:</strong> We are onboarding our first agency cohort before opening self-serve billing. Clicking an Early Access button records product demand so we prioritize the exact API/MCP endpoints teams actually pay for.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>ConsentSpec · Pure MIT Open-Source Core + Agency Pro Early Access</span>
+      <span><a href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">github.com/twtschi/consentspec</a></span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="waitlist-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close">&times;</button>
+      <h3 id="modal-title">Request Early Access</h3>
+      <p class="modal-sub" id="modal-sub">Early Access is opening in batches — no card required today. Leave your email to get API/MCP credentials first and lock early pricing.</p>
+
+      <form id="waitlist-form">
+        <input class="hp-field" type="text" name="_hp" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="plan" id="field-plan" value="agency_pro_monthly">
+        <input type="hidden" name="price_anchor" id="field-price" value="$49/mo">
+        <input type="hidden" name="cta_id" id="field-cta" value="modal_direct">
+
+        <div class="field">
+          <label for="field-email">Work email *</label>
+          <input id="field-email" name="email" type="email" required placeholder="alex@agency.com">
+        </div>
+
+        <div class="field">
+          <label for="field-feature">Which Pro capability would make you pay?</label>
+          <select id="field-feature" name="primary_feature">
+            <option value="Hosted Audit API (EU Nodes) + MCP Server">Hosted Audit API (EU Nodes) + Remote MCP Server</option>
+            <option value="Remote MCP Server for Claude/Cursor">Remote MCP Server for Claude / Cursor workflows</option>
+            <option value="42+ CMP Library + Whitelabel PDF Reports">42+ CMP Library + Whitelabel Client PDF Reports</option>
+            <option value="GitHub Action + Baseline Diff CI">Official GitHub Action + Baseline Diff CI</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="field-scale">Client domains / sites managed</label>
+          <select id="field-scale" name="scale">
+            <option value="1-5 sites">1–5 sites</option>
+            <option value="6-20 sites" selected>6–20 sites</option>
+            <option value="21-50 sites">21–50 sites</option>
+            <option value="50+ sites">50+ sites</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="field-notes">CMPs or workflow notes (optional)</label>
+          <textarea id="field-notes" name="notes" rows="2" placeholder="e.g. Cookiebot + Shopify Plus, need EU checks from GitHub Actions"></textarea>
+        </div>
+
+        <button class="btn btn-primary" type="submit" style="width:100%;" id="submit-btn">Join Early Access List</button>
+        <div class="status-msg" id="status-msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
