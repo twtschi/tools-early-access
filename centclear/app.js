@@ -104,7 +104,7 @@
     sendEvent(basePayload('page_view'));
   }
 
-  // Interactive tabs
+  // Interactive showcase tabs
   document.querySelectorAll('.tab-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var target = btn.getAttribute('data-tab');
@@ -119,29 +119,73 @@
     });
   });
 
-  // Catch-Up ROI Calculator (illustrative: ~0.75 hr saved per client-month vs manual spreadsheets)
+  // Transparent Catch-Up ROI Calculator
+  // Formula: hours = clients * months * 0.75; staffUsd = hours * rate; backfillAvoided = clients * 750
   var monthsRange = document.getElementById('months-range');
   var clientsRange = document.getElementById('clients-range');
+  var rateRange = document.getElementById('rate-range');
+
   var monthsVal = document.getElementById('months-val');
   var clientsVal = document.getElementById('clients-val');
+  var rateVal = document.getElementById('rate-val');
   var hoursSaved = document.getElementById('hours-saved');
   var costSaved = document.getElementById('cost-saved');
+  var rateSub = document.getElementById('rate-sub');
+  var backfillSaved = document.getElementById('backfill-saved');
+  var netSaved = document.getElementById('net-saved');
+  var netSub = document.getElementById('net-sub');
+  var formulaHours = document.getElementById('formula-hours');
+  var formulaStaff = document.getElementById('formula-staff');
+  var formulaA2x = document.getElementById('formula-a2x');
+  var formulaPayback = document.getElementById('formula-payback');
 
   function updateRoi() {
     if (!monthsRange || !clientsRange) return;
     var m = Number(monthsRange.value) || 18;
     var c = Number(clientsRange.value) || 4;
-    var hrs = Math.round(m * c * 0.75);
-    var usd = hrs * 55;
-    monthsVal.textContent = m + ' months';
-    clientsVal.textContent = c + (c === 1 ? ' client' : ' clients');
-    hoursSaved.textContent = hrs + ' hrs';
-    costSaved.textContent = '$' + usd.toLocaleString('en-US');
+    var r = rateRange ? (Number(rateRange.value) || 55) : 55;
+
+    var hrs = Math.round(m * c * 0.75 * 10) / 10;
+    var staffUsd = Math.round(hrs * r);
+    var a2xUsd = c * 750;
+    var licenseCost = 199;
+    var netUsd = Math.max(0, staffUsd - licenseCost);
+    var roiMult = (staffUsd / licenseCost).toFixed(1);
+
+    var hrsLabel = Number.isInteger(hrs) ? String(hrs) : hrs.toFixed(1);
+    var clientUnit = c === 1 ? 'client' : 'clients';
+    var storeUnit = c === 1 ? 'store' : 'stores';
+
+    if (monthsVal) monthsVal.textContent = m + ' months';
+    if (clientsVal) clientsVal.textContent = c + ' ' + clientUnit;
+    if (rateVal) rateVal.textContent = '$' + r + ' / hr';
+    if (hoursSaved) hoursSaved.textContent = hrsLabel + ' hrs';
+    if (costSaved) costSaved.textContent = '$' + staffUsd.toLocaleString('en-US');
+    if (rateSub) rateSub.textContent = 'At $' + r + '/hr loaded staff rate';
+    if (backfillSaved) backfillSaved.textContent = '$' + a2xUsd.toLocaleString('en-US');
+    if (netSaved) netSaved.textContent = '$' + netUsd.toLocaleString('en-US');
+    if (netSub) {
+      netSub.textContent = roiMult + '× return on staff time alone — plus ~$' + a2xUsd.toLocaleString('en-US') + ' in avoided per-store backfill fees.';
+    }
+    if (formulaHours) {
+      formulaHours.textContent = 'Hours saved = ' + c + ' ' + clientUnit + ' × ' + m + ' mo × 0.75 hr/client-mo = ' + hrsLabel + ' hrs';
+    }
+    if (formulaStaff) {
+      formulaStaff.textContent = 'Staff cost saved = ' + hrsLabel + ' hrs × $' + r + '/hr = $' + staffUsd.toLocaleString('en-US');
+    }
+    if (formulaA2x) {
+      formulaA2x.textContent = 'Est. A2X/LMB backfill avoided = ' + c + ' ' + storeUnit + ' × $750/store ($500–$1,500 range) = $' + a2xUsd.toLocaleString('en-US');
+    }
+    if (formulaPayback) {
+      var perClientStaff = Math.round(m * 0.75 * r);
+      formulaPayback.textContent = 'Single ' + m + '-mo cleanup saves ~$' + perClientStaff.toLocaleString('en-US') + ' vs. $199/yr license';
+    }
   }
 
   if (monthsRange && clientsRange) {
     monthsRange.addEventListener('input', updateRoi);
     clientsRange.addEventListener('input', updateRoi);
+    if (rateRange) rateRange.addEventListener('input', updateRoi);
     updateRoi();
   }
 

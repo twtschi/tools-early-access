@@ -111,7 +111,14 @@
     sendEvent(basePayload('page_view'));
   }
 
-  // 2. Interactive code tabs
+  // 2. Interactive Hero code tabs
+  var statusLabels = {
+    cli: 'Live on GitHub (MIT)',
+    api: 'Agency Pro · Early Access (EU)',
+    mcp: 'Agency Pro · Early Access (MCP)'
+  };
+  var terminalStatus = document.getElementById('terminal-status');
+
   document.querySelectorAll('.tab-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var target = btn.getAttribute('data-tab');
@@ -122,6 +129,24 @@
       });
       document.querySelectorAll('[data-panel]').forEach(function (panel) {
         panel.hidden = panel.getAttribute('data-panel') !== target;
+      });
+      if (terminalStatus && statusLabels[target]) {
+        terminalStatus.textContent = statusLabels[target];
+      }
+    });
+  });
+
+  // 2b. Interactive White-Label Report Showcase tabs
+  document.querySelectorAll('.report-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-report');
+      document.querySelectorAll('.report-tab').forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      document.querySelectorAll('[data-report-panel]').forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-report-panel') !== target;
       });
     });
   });
