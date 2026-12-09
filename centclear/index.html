@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CentClear — Zero-Upload Ecommerce Catch-Up Reconciliation &amp; Offline CPA Workbench</title>
-  <meta name="description" content="Reconcile 12–24 months of Amazon V2, Shopify, Stripe, and PayPal payouts against bank statements to exact integer cents. Zero-upload offline workbench for bookkeeping firms.">
+  <title>CentClear — Offline Ecommerce Payout Reconciliation &amp; CPA Workpaper Suite</title>
+  <meta name="description" content="Reconcile 12–24 months of Amazon V2, Shopify, Stripe, and PayPal payouts against bank statements to exact integer cents. Zero-upload offline workbench for accounting practices.">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav">
+    <div class="wrap nav">
       <a class="brand" href="#">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="18" rx="1"></rect>
             <line x1="8" y1="8" x2="16" y2="8"></line>
             <line x1="8" y1="12" x2="12" y2="12"></line>
             <polyline points="13 16 15 18 18 14"></polyline>
@@ -22,11 +22,11 @@
         <span>CentClear</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a class="hide-sm" href="#proof">Audit Proof</a>
+        <a class="hide-sm" href="#workpaper">Workpaper</a>
         <a class="hide-sm" href="#compare">vs. A2X &amp; Excel</a>
         <a class="hide-sm" href="#roi">Catch-Up ROI</a>
-        <a class="hide-sm" href="#pricing">Pricing</a>
-        <a class="hide-sm" href="#faq">Firm FAQ</a>
+        <a class="hide-sm" href="#pricing">Licensing</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
         <a href="https://github.com/twtschi/centclear" target="_blank" rel="noopener">GitHub</a>
         <button class="btn btn-primary btn-sm"
           data-cta="nav_early_access"
@@ -40,165 +40,56 @@
   </header>
 
   <main>
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              <polyline points="9 12 11 14 15 10"></polyline>
-            </svg>
-            <span>Zero-Upload · Integer-Cent Math · Early Access</span>
-          </div>
-
-          <h1>Clean up 24 months of messy ecommerce payouts without uploading client CSVs.</h1>
-
-          <p class="hero-sub">
-            Built for <strong>ecommerce bookkeeping practices and CPA firms</strong> tackling historical catch-ups and bank-clearing audits. Staff drop Shopify, Amazon V2, Stripe, PayPal, and bank CSVs into a single offline browser file — no terminal required — and download balanced Xero/QBO journals plus a CPA <code>.xlsx</code> workpaper while <strong>0 bytes</strong> leave your machine.
-          </p>
-
-          <div class="hero-actions">
-            <button class="btn btn-primary"
-              data-cta="hero_practice_annual"
-              data-plan="practice_annual"
-              data-price="$199/yr"
-              data-feature="Multi-File Offline Workbench + Local MCP Server">
-              Request Practice License ($199/yr)
-            </button>
-            <a class="btn btn-secondary" href="https://github.com/twtschi/centclear" target="_blank" rel="noopener">
-              Inspect MIT Core CLI
-            </a>
-          </div>
-
-          <div class="hero-note">
-            Early Access validation — <strong>no credit card required today</strong>. Unlimited clients &amp; stores per firm, perpetual offline audit access for purchased builds.
-          </div>
-
-          <div class="proof-strip" aria-label="Core audit guarantees">
-            <div class="proof-item">
-              <div class="proof-val emerald">0 bytes</div>
-              <div class="proof-label">Client CSVs uploaded to cloud</div>
-            </div>
-            <div class="proof-item">
-              <div class="proof-val">$0.00</div>
-              <div class="proof-label">Integer-cent clearing proof</div>
-            </div>
-            <div class="proof-item">
-              <div class="proof-val">Unlimited</div>
-              <div class="proof-label">Client stores per practice</div>
-            </div>
-          </div>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <h1>Clean up 24 months of ecommerce payouts without uploading client CSVs.</h1>
+        <p class="hero-sub">
+          An offline reconciliation workbench and local CLI for ecommerce bookkeeping and CPA practices. Staff drop Shopify, Amazon V2, Stripe, PayPal, and bank statement exports into one local browser file — proving clearing balances to 0 cents and exporting balanced Xero/QBO journals plus a 6-tab CPA Excel workpaper while zero bytes leave the workstation.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary"
+            data-cta="hero_practice_annual"
+            data-plan="practice_annual"
+            data-price="$199/yr"
+            data-feature="Multi-File Offline Workbench + Local MCP Server">
+            Request Practice License ($199/yr)
+          </button>
+          <a class="btn btn-secondary" href="https://github.com/twtschi/centclear" target="_blank" rel="noopener">
+            Inspect MIT Core CLI
+          </a>
         </div>
+        <p class="hero-note">
+          Early Access validation — no credit card required today. Unlimited client stores per firm; perpetual offline audit access for purchased builds.
+        </p>
+      </div>
+    </section>
 
-        <div class="showcase-shell" aria-label="CentClear offline workbench and output preview">
-          <div class="showcase-bar">
+    <section id="workpaper" class="workpaper-section" aria-label="Offline reconciliation workpaper preview">
+      <div class="wrap">
+        <div class="sheet">
+          <div class="sheet-bar">
             <div class="tabs" role="tablist">
               <button class="tab-btn active" role="tab" aria-selected="true" data-tab="workbench">Offline Workbench</button>
-              <button class="tab-btn" role="tab" aria-selected="false" data-tab="outputs">Xero / QBO / .xlsx</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-tab="audit">Audit Log &amp; Journals</button>
               <button class="tab-btn" role="tab" aria-selected="false" data-tab="mcp">Local MCP</button>
               <button class="tab-btn" role="tab" aria-selected="false" data-tab="cli">MIT CLI</button>
             </div>
-            <span class="bar-status"><span class="status-dot" aria-hidden="true"></span><span>Local · 0 Bytes Uploaded</span></span>
+            <span class="sheet-meta">127.0.0.1 / local file — 0 bytes uploaded</span>
           </div>
 
-          <div class="panel-body" data-panel="workbench">
-            <div class="workbench-stage">
-              <img class="workbench-img"
-                src="./assets/workbench-hero.png"
-                alt="CentClear Offline CPA Reconciliation Workbench showing saved client COA profile, 4-channel CSV/TSV file drop slots, Xero/QBO/CPA Excel export buttons, and $0.00 Clearing Account Roll-Forward Proof">
-            </div>
-            <div class="stage-steps">
-              <div class="stage-step">
-                <span class="step-num">1</span>
-                <span><strong>Drop CSV / TSV files</strong><br>No CLI, no OAuth, non-ecommerce bank rows auto-ignored</span>
-              </div>
-              <div class="stage-step">
-                <span class="step-num">2</span>
-                <span><strong>Verify $0.00 Clearing</strong><br>Exact integer-cent proof + catches short/missing bank deposits</span>
-              </div>
-              <div class="stage-step">
-                <span class="step-num">3</span>
-                <span><strong>Export CPA Package</strong><br>Xero 10-col CSV, QBO CSV + checklist, and CPA .xlsx workpaper</span>
-              </div>
-            </div>
+          <div class="sheet-stage" data-panel="workbench">
+            <img class="sheet-img"
+              src="./assets/workbench-hero.png"
+              alt="CentClear Offline CPA Reconciliation Workbench with saved client Chart of Accounts profile, 4-channel CSV/TSV file inputs, Xero/QBO/CPA Excel export buttons, and Clearing Account Roll-Forward Proof showing 0.00 variance">
           </div>
 
-          <div class="panel-body ledger-preview" data-panel="outputs" hidden>
-            <div class="ledger-head">
-              <span class="ledger-title">Actual Output Sample — Xero 10-Column Manual Journal (Amazon Split)</span>
-              <span class="ledger-badge">Debits = Credits ($0.00)</span>
-            </div>
-            <div class="table-scroll">
-              <table class="mini-ledger">
-                <thead>
-                  <tr>
-                    <th>*Narration</th>
-                    <th>*Date</th>
-                    <th>*AccountCode</th>
-                    <th>*TaxRate</th>
-                    <th class="r">*Amount</th>
-                    <th>Tracking1</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Amazon 20984511001 (Part 1/2 - 2026-08)</td>
-                    <td class="num">31/08/2026</td>
-                    <td class="num">203</td>
-                    <td>Tax Exempt (0%)</td>
-                    <td class="num r">-300.00</td>
-                    <td>Channel: Amazon</td>
-                  </tr>
-                  <tr>
-                    <td>Amazon 20984511001 — FBA &amp; Referral Fees</td>
-                    <td class="num">31/08/2026</td>
-                    <td class="num">405</td>
-                    <td>Tax Exempt (0%)</td>
-                    <td class="num r">57.50</td>
-                    <td>Channel: Amazon</td>
-                  </tr>
-                  <tr>
-                    <td>Amazon 20984511001 — Sales Tax Collected</td>
-                    <td class="num">31/08/2026</td>
-                    <td class="num">820</td>
-                    <td>Tax Exempt (0%)</td>
-                    <td class="num r">-24.00</td>
-                    <td>Channel: Amazon</td>
-                  </tr>
-                  <tr>
-                    <td>Amazon 20984511001 — Marketplace Tax Withheld</td>
-                    <td class="num">31/08/2026</td>
-                    <td class="num">821</td>
-                    <td>Tax Exempt (0%)</td>
-                    <td class="num r">24.00</td>
-                    <td>Channel: Amazon</td>
-                  </tr>
-                  <tr>
-                    <td>Amazon 20984511001 — Platform Reserve</td>
-                    <td class="num">31/08/2026</td>
-                    <td class="num">125</td>
-                    <td>Tax Exempt (0%)</td>
-                    <td class="num r">-50.00</td>
-                    <td>Channel: Amazon</td>
-                  </tr>
-                  <tr class="total-row">
-                    <td colspan="4">Amazon Clearing — 20984511001 [2026-08] (Journal Net Balance: 0.00)</td>
-                    <td class="num r">292.50</td>
-                    <td>Acct 852</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="ledger-chips">
-              <span class="chip">Xero auto-split &le;299 rows</span>
-              <span class="chip">US / UK / AU / NZ / CA Tax Presets</span>
-              <span class="chip">QBO Parent:Sub + Class</span>
-              <span class="chip">6-Tab CPA .xlsx Workpaper</span>
-            </div>
+          <div class="sheet-stage" data-panel="audit" hidden>
+            <img class="sheet-img"
+              src="./assets/workbench-audit-journals.png"
+              alt="CentClear Audit Output showing 4-channel Clearing Roll-Forward Proof at 0.00 variance, Anomaly Audit Log flagging a -$15.00 short deposit and -$96.80 missing deposit, and 9 balanced double-entry journals">
           </div>
 
-          <pre class="code-panel" data-panel="mcp" hidden><span class="k-dim">// Optional for technical staff: Local MCP Server on 127.0.0.1</span>
-<span class="k-dim">// Raw bank &amp; settlement files stay 100% on your workstation</span>
+          <pre class="code-panel" data-panel="mcp" hidden><span class="k-dim">// Optional Local MCP Server on 127.0.0.1 — raw client CSVs never leave your machine</span>
 {
   <span class="k-key">"tool"</span>: "centclear.reconcile_catchup",
   <span class="k-key">"arguments"</span>: {
@@ -209,9 +100,9 @@
   }
 }
 
-<span class="k-ok">✓ 8 payouts reconciled across 4 channels</span> (0 bytes uploaded)
-<span class="k-ok">✓ Clearing roll-forward variance:</span> $0.00 (exact integer cents)
-<span class="k-warn">! 2 critical bank gaps flagged</span> → Reconciliation_Workpaper.xlsx</pre>
+<span class="k-ok">OK</span> 8 payouts reconciled across 4 channels (0 bytes uploaded)
+<span class="k-ok">OK</span> Clearing roll-forward proof variance: 0.00 (exact integer cents)
+<span class="k-warn">!!</span> 2 critical bank deposit gaps flagged -&gt; Reconciliation_Workpaper.xlsx</pre>
 
           <pre class="code-panel" data-panel="cli" hidden><span class="k-dim"># Free MIT Core CLI on GitHub (Shopify dual-CSV + Stripe + Bank)</span>
 git clone https://github.com/twtschi/centclear.git
@@ -224,156 +115,182 @@ centclear reconcile \
   --bank tests/fixtures/bank_statement.csv \
   --out-dir ./audit_out
 
-<span class="k-ok">✓</span> Pure integer minor-unit math (0 floating-point drift)
-<span class="k-ok">✓</span> 50,000 rows reconciled in ~2.6 seconds locally</pre>
+<span class="k-ok">OK</span> Pure ISO-4217 integer minor-unit math (0 floating-point drift)
+<span class="k-ok">OK</span> 50,000 rows reconciled in ~2.6 seconds locally</pre>
+
+          <div class="ledger-block">
+            <div class="ledger-header">
+              <span class="ledger-title">Sample Output — Clearing Roll-Forward &amp; Xero 10-Column Manual Journal (Amazon Cross-Month Split, Part 1/2)</span>
+              <span class="ledger-proof">Proof Variance: $0.00 · Debits = Credits</span>
+            </div>
+            <div class="table-scroll">
+              <table class="ledger-table">
+                <thead>
+                  <tr>
+                    <th>*Narration</th>
+                    <th>*Date</th>
+                    <th>Description</th>
+                    <th>*AccountCode</th>
+                    <th>*TaxRate</th>
+                    <th class="r">*Amount</th>
+                    <th>Tracking1</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="col-narration">Amazon 20984511001 (Part 1/2 · 2026-08)</td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">gross_sales</td>
+                    <td class="num col-acct">203</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">-300.00</td>
+                    <td class="col-track">Channel: Amazon</td>
+                  </tr>
+                  <tr>
+                    <td class="col-narration"></td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">fba_fee</td>
+                    <td class="num col-acct">405</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">57.50</td>
+                    <td class="col-track">Channel: Amazon</td>
+                  </tr>
+                  <tr>
+                    <td class="col-narration"></td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">sales_tax</td>
+                    <td class="num col-acct">820</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">-24.00</td>
+                    <td class="col-track">Channel: Amazon</td>
+                  </tr>
+                  <tr>
+                    <td class="col-narration"></td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">marketplace_tax_withheld</td>
+                    <td class="num col-acct">821</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">24.00</td>
+                    <td class="col-track">Channel: Amazon</td>
+                  </tr>
+                  <tr>
+                    <td class="col-narration"></td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">reserve</td>
+                    <td class="num col-acct">125</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">-50.00</td>
+                    <td class="col-track">Channel: Amazon</td>
+                  </tr>
+                  <tr>
+                    <td class="col-narration"></td>
+                    <td class="num col-date">31/08/2026</td>
+                    <td class="col-desc">Amazon Clearing - 20984511001</td>
+                    <td class="num col-acct">852</td>
+                    <td class="col-tax">Tax Exempt (0%)</td>
+                    <td class="num r col-amount">292.50</td>
+                    <td class="col-track"></td>
+                  </tr>
+                  <tr class="total-row">
+                    <td class="col-total-label" colspan="5">Journal Net Balance · Part 2/2 [2026-09] $120.00 · Bank BNK-005 matched: $412.50</td>
+                    <td class="num r val-ok col-total-val">0.00</td>
+                    <td class="num val-ok col-total-status">Matched 1:1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="spec-strip">
+            <div class="spec-cell">
+              <h3>Clearing Proof to $0.00</h3>
+              <p>Verifies <code>Opening + Net Activity − Matched Bank Deposits == Ending</code> across Shopify, Stripe, Amazon V2, and PayPal in exact integer cents.</p>
+            </div>
+            <div class="spec-cell">
+              <h3>Channel-Aware Audit Flags</h3>
+              <p>Surfaces exact short deposits (e.g. <code>-$15.00</code>), missing deposits, and Stripe fee drift without false-flagging normal 20–35% Amazon FBA fees.</p>
+            </div>
+            <div class="spec-cell">
+              <h3>5-Country Xero &amp; QBO Rules</h3>
+              <p>Saves per-client COA profiles locally, supports US/UK/AU/NZ/CA Xero tax codes (auto-split &le;299 rows), QBO <code>Parent:Sub</code>, and <code>DD/MM/YYYY</code> dates.</p>
+            </div>
+            <div class="spec-cell">
+              <h3>No Terminal Required</h3>
+              <p>Bookkeepers open one offline HTML file and export CPA <code>.xlsx</code> workpapers (v0.2 adds multi-file batch drag-and-drop and live <code>=SUM()</code> formulas).</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="proof" class="section">
-      <div class="container">
-        <div class="section-kicker">Real Workbench Output · Zero Mockups</div>
-        <h2>Every bank deposit discrepancy and month-end split surfaced before import.</h2>
-        <p class="section-lead">
-          Below is an unretouched capture from the single-file offline workbench reconciling Shopify dual-CSV, Stripe Balance Change, Amazon Flat File V2 (66 built-in codes), and PayPal rolling activity against a bank statement CSV.
-        </p>
-
-        <div class="artifact-grid">
-          <div class="artifact-frame">
-            <div class="artifact-cap">
-              <span>Clearing Roll-Forward Proof, Anomaly Log &amp; Balanced Journals</span>
-              <span class="ledger-badge">4 Channels · Variance 0.00</span>
-            </div>
-            <div class="artifact-img-wrap">
-              <img src="./assets/workbench-audit-journals.png"
-                alt="Real CentClear audit output showing Clearing Account Roll-Forward Proof with 0.00 variance across Amazon, PayPal, Shopify, and Stripe, Anomaly Audit Log flagging a -$15.00 short deposit and -$96.80 missing deposit, and 9 balanced double-entry journals">
-            </div>
-          </div>
-
-          <div class="callout-stack">
-            <div class="callout-card emerald">
-              <h3>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                <span>Clearing Roll-Forward Proved to $0.00</span>
-              </h3>
-              <p>Verifies <code>Opening + Net Gateway Activity − Matched Bank Deposits == Expected Ending</code> across every channel and currency in exact integer cents, leaving clean uncleared transit items visible at month-end.</p>
-            </div>
-
-            <div class="callout-card amber">
-              <h3>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
-                  <line x1="12" y1="9" x2="12" y2="13"></line>
-                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
-                </svg>
-                <span>Channel-Aware Bank &amp; Fee Anomaly Audit</span>
-              </h3>
-              <p>Flags exact short bank deposits (e.g. <code>-$15.00</code> on <code>BNK-002</code>), missing payouts (<code>-$96.80</code>), and Stripe fee drift (<code>490 bps</code>) — without flooding your log with false alarms on normal 20–35% Amazon FBA fees.</p>
-            </div>
-
-            <div class="callout-card">
-              <h3>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1b365d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
-                  <line x1="3" y1="10" x2="21" y2="10"></line>
-                  <line x1="9" y1="20" x2="9" y2="10"></line>
-                </svg>
-                <span>Per-Client COA Profiles &amp; 5-Country Tax Codes</span>
-              </h3>
-              <p>Save each client's exact Chart of Accounts, per-channel P&amp;L split (Xero <code>TrackingName1</code> / QBO <code>Class</code>), regional tax codes (US, UK <code>No VAT</code>, AU <code>BAS Excluded</code>, NZ, CA), and UK/EU <code>DD/MM/YYYY</code> bank dates locally as portable <code>.json</code> profiles.</p>
-            </div>
-
-            <div class="callout-card">
-              <h3>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1b365d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                  <polyline points="14 2 14 8 20 8"></polyline>
-                  <line x1="8" y1="13" x2="16" y2="13"></line>
-                  <line x1="8" y1="17" x2="13" y2="17"></line>
-                </svg>
-                <span>CPA Workpaper &amp; Safe Accounting Imports</span>
-              </h3>
-              <p>Exports official 10-column Xero Manual Journals (auto-chunked &le;299 rows), QBO <code>Parent:Sub</code> journals with a mandatory <code>QBO_PRE_IMPORT_CHECKLIST.md</code>, and 6-tab CPA Excel workpapers (v0.2 upgrade adds live numeric <code>=SUM()</code> formulas &amp; multi-file batch drag-and-drop).</p>
-            </div>
-          </div>
+    <section id="compare" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How CentClear fits beside A2X, Link My Books, and manual spreadsheets</h2>
+          <p>We do not ask practices to replace A2X or Link My Books on clients who already pay for daily auto-sync. CentClear targets 12–24 month historical catch-ups, independent bank-deposit verification, and unlimited-store practice audits.</p>
         </div>
-      </div>
-    </section>
 
-    <section id="compare" class="section section-alt">
-      <div class="container">
-        <div class="section-kicker">Honest Practice Positioning</div>
-        <h2>Manual Excel vs. A2X / Link My Books Catch-Up vs. CentClear</h2>
-        <p class="section-lead">
-          We don't ask firms to rip out A2X or Link My Books where clients already pay for daily auto-sync. CentClear wins on <strong>12–24 month historical catch-ups, independent bank-deposit verification, and unlimited-store practice audits</strong>.
-        </p>
-
-        <div class="compare-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>Practice Evaluation Criterion</th>
-                <th>Manual Excel / VLOOKUP</th>
-                <th>A2X / Link My Books (Historical Backfill)</th>
-                <th class="col-centclear">CentClear Practice (Offline Suite)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>12–24 Month Catch-Up Cost</strong></td>
-                <td>Hidden staff burn: ~15–20 hrs/client ($800–$1,100+ in staff time)</td>
-                <td>Typically <strong>$500–$1,500+ per store</strong> in historical backfill tiers + active monthly plan</td>
-                <td class="col-centclear"><strong>$199/yr</strong> or <strong>$149 one-time</strong> — flat firm license, unlimited stores &amp; months</td>
-              </tr>
-              <tr>
-                <td><strong>Independent Bank Cash Verification</strong></td>
-                <td>Error-prone manual matching; easy to miss short deposits or chargeback clawbacks</td>
-                <td><span class="tag-no">—</span> Posts settlement summaries; relies on manual bank-feed matching in Xero/QBO</td>
-                <td class="col-centclear"><span class="tag-yes">✓</span> Matches payouts directly to actual bank statement CSVs &amp; flags short/missing cash to $0.00</td>
-              </tr>
-              <tr>
-                <td><strong>Month-End Accrual Split &amp; Clearing Proof</strong></td>
-                <td>Manual date filtering; floating-point rounding drift across periods</td>
-                <td><span class="tag-yes">✓</span> Automated month-end settlement splitting</td>
-                <td class="col-centclear"><span class="tag-yes">✓</span> Exact integer-cent accrual splitting + full Clearing Roll-Forward Proof</td>
-              </tr>
-              <tr>
-                <td><strong>Bookkeeper Usability (No CLI)</strong></td>
-                <td>Familiar spreadsheet, high key-person error risk</td>
-                <td><span class="tag-yes">✓</span> Web dashboard</td>
-                <td class="col-centclear"><span class="tag-yes">✓</span> Single-file local browser workbench (zero install, zero terminal) + optional Local MCP</td>
-              </tr>
-              <tr>
-                <td><strong>Client Data Custody / OAuth Risk</strong></td>
-                <td>Local files</td>
-                <td>Cloud SaaS; requires live client OAuth tokens across Amazon, Shopify, Xero/QBO</td>
-                <td class="col-centclear"><span class="tag-yes">✓</span> 100% zero-upload local execution — ideal for closed stores, audits &amp; strict NDAs</td>
-              </tr>
-              <tr>
-                <td><strong>Ongoing Daily Auto-Sync (Hands-Off)</strong></td>
-                <td><span class="tag-no">—</span> Manual export every month</td>
-                <td><span class="tag-yes">✓</span> <strong>Native strength of A2X / LMB</strong> (keep it for ongoing monthly clients)</td>
-                <td class="col-centclear"><span class="tag-honest">CSV-based</span> Built specifically for historical catch-ups, onboarding cleanups &amp; periodic audits</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Evaluation Criterion</th>
+              <th>Manual Excel / VLOOKUP</th>
+              <th>A2X / Link My Books (Backfill)</th>
+              <th class="col-cc">CentClear Practice (Offline Suite)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="cell-criterion">12–24 Month Catch-Up Cost</td>
+              <td data-label="Manual Excel / VLOOKUP">~15–20 staff hrs/client ($800–$1,100+ internal labor cost)</td>
+              <td data-label="A2X / Link My Books (Backfill)">Typically $500–$1,500+ per store in historical backfill tiers plus monthly plan</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)"><strong>$199/yr</strong> or <strong>$149 one-time</strong> — flat firm license, unlimited stores and months</td>
+            </tr>
+            <tr>
+              <td class="cell-criterion">Bank Statement Cash Audit</td>
+              <td data-label="Manual Excel / VLOOKUP">Manual line matching; short deposits and chargebacks easily missed</td>
+              <td data-label="A2X / Link My Books (Backfill)"><span class="mark-no">No</span> — posts settlement summaries; relies on manual bank-feed matching in Xero/QBO</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)"><span class="mark-ok">Yes</span> — reconciles payouts directly to bank statement CSVs and flags short/missing cash to $0.00</td>
+            </tr>
+            <tr>
+              <td class="cell-criterion">Month-End Accrual Split</td>
+              <td data-label="Manual Excel / VLOOKUP">Manual date filtering with floating-point rounding drift</td>
+              <td data-label="A2X / Link My Books (Backfill)"><span class="mark-ok">Yes</span> — automated month-end settlement splitting</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)"><span class="mark-ok">Yes</span> — exact integer-cent accrual splitting plus Clearing Roll-Forward Proof</td>
+            </tr>
+            <tr>
+              <td class="cell-criterion">Client Data Custody &amp; OAuth</td>
+              <td data-label="Manual Excel / VLOOKUP">Local files</td>
+              <td data-label="A2X / Link My Books (Backfill)">Cloud SaaS; requires live client OAuth tokens across Amazon, Shopify, Xero/QBO</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)"><span class="mark-ok">Zero upload</span> — 100% local execution; works for closed stores, audits, and strict NDAs</td>
+            </tr>
+            <tr>
+              <td class="cell-criterion">Bookkeeper Workflow</td>
+              <td data-label="Manual Excel / VLOOKUP">Familiar spreadsheet, high formula error risk</td>
+              <td data-label="A2X / Link My Books (Backfill)">Web dashboard</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)">Single-file local browser workbench (zero install, no CLI) plus optional Local MCP</td>
+            </tr>
+            <tr>
+              <td class="cell-criterion">Hands-Off Daily Auto-Sync</td>
+              <td data-label="Manual Excel / VLOOKUP">Manual monthly export</td>
+              <td data-label="A2X / Link My Books (Backfill)"><span class="mark-ok">Native strength</span> — keep A2X/LMB for ongoing monthly retainer clients</td>
+              <td class="col-cc" data-label="CentClear Practice (Offline Suite)">CSV-based — purpose-built for historical catch-ups, onboarding cleanups, and periodic audits</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section id="roi" class="section">
-      <div class="container">
-        <div class="section-kicker">Transparent Practice Math</div>
-        <h2>Catch-Up ROI Calculator (Check Every Assumption)</h2>
-        <p class="section-lead">
-          No black-box savings claims. Adjust your backlog scope and loaded staff rate below — every formula is shown explicitly so partners can verify the payback in seconds.
-        </p>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Catch-up ROI calculator with every formula exposed</h2>
+          <p>Adjust your historical backlog scope and loaded staff rate. All arithmetic is shown line by line so partners can audit the assumptions directly.</p>
+        </div>
 
-        <div class="roi-box">
-          <div class="roi-controls">
-            <div class="range-group">
+        <div class="roi-split">
+          <div class="roi-left">
+            <div class="range-row">
               <label for="months-range">
                 <span>Historical backlog months per client</span>
                 <strong id="months-val">18 months</strong>
@@ -381,7 +298,7 @@ centclear reconcile \
               <input id="months-range" type="range" min="3" max="36" step="3" value="18">
             </div>
 
-            <div class="range-group">
+            <div class="range-row">
               <label for="clients-range">
                 <span>Catch-up or audit clients per year</span>
                 <strong id="clients-val">4 clients</strong>
@@ -389,7 +306,7 @@ centclear reconcile \
               <input id="clients-range" type="range" min="1" max="20" step="1" value="4">
             </div>
 
-            <div class="range-group">
+            <div class="range-row">
               <label for="rate-range">
                 <span>Loaded bookkeeper / senior staff rate</span>
                 <strong id="rate-val">$55 / hr</strong>
@@ -397,161 +314,175 @@ centclear reconcile \
               <input id="rate-range" type="range" min="35" max="110" step="5" value="55">
             </div>
 
-            <div class="formula-box" aria-label="Transparent ROI formulas">
-              <strong>Explicit Assumptions &amp; Formulas (Illustrative Benchmark)</strong>
+            <div class="formula-notes" aria-label="Explicit ROI formulas">
+              <div class="formula-notes-title">Explicit Formulas (Illustrative Benchmark)</div>
               <div class="formula-line" id="formula-hours">Hours saved = 4 clients × 18 mo × 0.75 hr/client-mo = 54 hrs</div>
-              <div class="formula-line" id="formula-staff">Staff cost saved = 54 hrs × $55/hr = $2,970</div>
-              <div class="formula-line" id="formula-a2x">Est. A2X/LMB backfill avoided = 4 stores × $750/store (est. $500–$1,500) = $3,000</div>
-              <div class="formula-line" id="formula-payback">vs. $199/yr Practice License → pays back on Client #1</div>
+              <div class="formula-line" id="formula-staff">Staff labor saved = 54 hrs × $55/hr = $2,970</div>
+              <div class="formula-line" id="formula-a2x">SaaS backfill avoided = 4 stores × $750/store ($500–$1,500 range) = $3,000</div>
+              <div class="formula-line" id="formula-payback">Single 18-mo cleanup saves ~$743 vs. $199/yr license</div>
             </div>
           </div>
 
-          <div class="roi-metrics">
-            <div class="metric">
-              <div class="metric-label">Manual spreadsheet hours saved</div>
-              <div class="metric-val" id="hours-saved">54 hrs</div>
-              <div class="metric-sub">At 0.75 hr saved / client-month</div>
-            </div>
-
-            <div class="metric">
-              <div class="metric-label">Staff labor saved</div>
-              <div class="metric-val" id="cost-saved">$2,970</div>
-              <div class="metric-sub" id="rate-sub">At $55/hr loaded staff rate</div>
-            </div>
-
-            <div class="metric">
-              <div class="metric-label">Per-store SaaS backfill fees avoided</div>
-              <div class="metric-val" id="backfill-saved">$3,000</div>
-              <div class="metric-sub">Conservative $750/store midpoint ($500–$1,500 range)</div>
-            </div>
-
-            <div class="metric">
-              <div class="metric-label">CentClear Practice License</div>
-              <div class="metric-val">$199<span style="font-size:0.9rem;color:#525d6e;">/yr</span></div>
-              <div class="metric-sub">Or $149 one-time · unlimited stores</div>
-            </div>
-
-            <div class="metric highlight">
-              <div class="metric-label">Net illustrative firm benefit vs. manual cleanup (after $199/yr license)</div>
-              <div class="metric-val" id="net-saved">$2,771</div>
-              <div class="metric-sub" id="net-sub">14.9× return on staff time alone — before counting avoided per-store backfill fees.</div>
-            </div>
+          <div class="roi-right">
+            <table class="roi-statement" aria-label="ROI summary statement">
+              <tbody>
+                <tr>
+                  <th>
+                    Manual spreadsheet hours saved
+                    <span class="sub-desc">Benchmark: 0.75 hr saved per client-month vs. manual VLOOKUP &amp; accrual splitting</span>
+                  </th>
+                  <td id="hours-saved">54 hrs</td>
+                </tr>
+                <tr>
+                  <th>
+                    Staff labor cost saved
+                    <span class="sub-desc" id="rate-sub">At $55/hr loaded staff rate</span>
+                  </th>
+                  <td id="cost-saved">$2,970</td>
+                </tr>
+                <tr>
+                  <th>
+                    Est. per-store SaaS backfill fees avoided
+                    <span class="sub-desc">Conservative $750/store midpoint ($500–$1,500 A2X/LMB backfill range)</span>
+                  </th>
+                  <td id="backfill-saved">$3,000</td>
+                </tr>
+                <tr>
+                  <th>
+                    Less: CentClear Practice License
+                    <span class="sub-desc">Flat annual firm license (or $149 one-time), unlimited stores</span>
+                  </th>
+                  <td>-$199</td>
+                </tr>
+                <tr class="statement-total">
+                  <th>
+                    Net annual staff-time benefit
+                    <span class="sub-desc" id="net-sub">14.9× return on staff time alone — plus ~$3,000 in avoided per-store backfill fees.</span>
+                  </th>
+                  <td id="net-saved">$2,771</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="roi-footnote">Illustrative estimate only. Actual savings depend on transaction volume, number of gateways, and existing monthly connector contracts.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="pricing" class="section section-alt">
-      <div class="container">
-        <div class="section-kicker">Catch-Up &amp; Audit Economics</div>
-        <h2>Flat firm licensing — zero per-store tax.</h2>
-        <p class="section-lead">
-          Sized for how bookkeeping firms actually use catch-up and audit software. Request Early Access with zero obligation today while we finalize v0.2 multi-file batching and live-formula <code>.xlsx</code> workpapers.
+    <section id="pricing" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Flat firm licensing — no per-store tax</h2>
+          <p>Structured for intermittent catch-ups and periodic audits rather than recurring per-store SaaS rent. Request Early Access with zero obligation today.</p>
+        </div>
+
+        <div class="pricing-ledger">
+          <div class="tier-row">
+            <div class="tier-name">
+              <h3>Catch-Up Pass</h3>
+              <div class="tier-tag">Single engagement</div>
+            </div>
+            <div class="tier-price">$49 <span>/ 30-day pass</span></div>
+            <ul class="tier-scope">
+              <li>Offline Browser Workbench + Local CLI for Amazon V2 (66 codes), Shopify, Stripe, and PayPal</li>
+              <li>Xero 10-column CSV, QBO CSV + Pre-Import Checklist, and CPA <code>.xlsx</code> workpapers across unlimited historical months during pass</li>
+            </ul>
+            <div class="tier-action">
+              <button class="btn btn-secondary"
+                data-cta="pricing_catchup_pass"
+                data-plan="catchup_pass_49"
+                data-price="$49 pass"
+                data-feature="30-Day Single Catch-Up Pass">
+                Request Pass ($49)
+              </button>
+            </div>
+          </div>
+
+          <div class="tier-row tier-primary">
+            <div class="tier-name">
+              <h3>Practice License</h3>
+              <div class="tier-tag">Annual firm license</div>
+            </div>
+            <div class="tier-price">$199 <span>/ year</span></div>
+            <ul class="tier-scope">
+              <li><strong>Unlimited clients, stores, and historical months</strong> — multi-file batch offline workbench (v0.2) + Local MCP Server (127.0.0.1)</li>
+              <li>Per-client COA profiles, 5-country Xero tax presets, 12 months of CSV schema updates, and <strong>perpetual offline audit rights</strong> to downloaded builds</li>
+            </ul>
+            <div class="tier-action">
+              <button class="btn btn-primary"
+                data-cta="pricing_practice_annual"
+                data-plan="practice_annual"
+                data-price="$199/yr"
+                data-feature="Multi-File Offline Workbench + Local MCP Server">
+                Request License ($199/yr)
+              </button>
+            </div>
+          </div>
+
+          <div class="tier-row">
+            <div class="tier-name">
+              <h3>One-Time Offline License</h3>
+              <div class="tier-tag">Zero recurring fees</div>
+            </div>
+            <div class="tier-price">$149 <span>/ one-time</span></div>
+            <ul class="tier-scope">
+              <li>Current Offline Workbench + Local MCP Server with <strong>perpetual offline audit rights</strong> across unlimited clients and historical months</li>
+              <li>Optional $49/yr CSV schema update pack only if and when your firm chooses to upgrade</li>
+            </ul>
+            <div class="tier-action">
+              <button class="btn btn-secondary"
+                data-cta="pricing_onetime_149"
+                data-plan="onetime_149"
+                data-price="$149 one-time"
+                data-feature="One-Time Offline License + Local MCP">
+                Request One-Time ($149)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="early-access-note">
+          <strong>Early Access validation notice:</strong> No payment checkout is live today. We are confirming whether practices prefer the $199/yr Practice License or $149 One-Time Offline License before opening checkout, and notifying the list when v0.2 (multi-file drag-and-drop + numeric Excel <code>=SUM()</code> formulas) ships.
         </p>
-
-        <div class="pricing-grid">
-          <div class="price-card">
-            <span class="badge-tag">Single Engagement</span>
-            <h3>Catch-Up Pass</h3>
-            <div class="price">$49 <span>/ 30-day pass</span></div>
-            <ul class="feature-list">
-              <li>Offline Browser Workbench + Local CLI</li>
-              <li>Amazon V2 (66 codes), Shopify, Stripe &amp; PayPal</li>
-              <li>Xero 10-col CSV, QBO CSV + Pre-Import Checklist</li>
-              <li>CPA <code>.xlsx</code> workpapers for unlimited historical months during pass</li>
-            </ul>
-            <button class="btn btn-secondary"
-              data-cta="pricing_catchup_pass"
-              data-plan="catchup_pass_49"
-              data-price="$49 pass"
-              data-feature="30-Day Single Catch-Up Pass">
-              Request Catch-Up Pass ($49)
-            </button>
-          </div>
-
-          <div class="price-card featured">
-            <span class="badge-tag">Recommended for Firms · Early Access</span>
-            <h3>Practice License (Annual)</h3>
-            <div class="price">$199 <span>/ year</span></div>
-            <ul class="feature-list">
-              <li><strong>Unlimited clients, stores &amp; historical months</strong></li>
-              <li><strong>Multi-File Batch Offline Workbench (v0.2)</strong></li>
-              <li><strong>Local MCP Server &amp; Local API</strong> (127.0.0.1 only)</li>
-              <li>Per-client COA profiles + 5-country Xero tax presets</li>
-              <li>12 months of Amazon/Shopify CSV schema updates + <strong>perpetual offline audit rights</strong> to downloaded builds</li>
-            </ul>
-            <button class="btn btn-primary"
-              data-cta="pricing_practice_annual"
-              data-plan="practice_annual"
-              data-price="$199/yr"
-              data-feature="Multi-File Offline Workbench + Local MCP Server">
-              Request Practice License ($199/yr)
-            </button>
-          </div>
-
-          <div class="price-card">
-            <span class="badge-tag">Zero Subscription</span>
-            <h3>One-Time Offline License</h3>
-            <div class="price">$149 <span>/ one-time</span></div>
-            <ul class="feature-list">
-              <li>Current Offline Workbench + Local MCP Server</li>
-              <li><strong>Perpetual offline audit rights</strong> — zero recurring fees</li>
-              <li>Unlimited clients, stores &amp; historical months</li>
-              <li>Optional $49/yr schema update pack only when you need it</li>
-            </ul>
-            <button class="btn btn-emerald"
-              data-cta="pricing_onetime_149"
-              data-plan="onetime_149"
-              data-price="$149 one-time"
-              data-feature="One-Time Offline License + Local MCP">
-              Request One-Time License ($149)
-            </button>
-          </div>
-        </div>
-
-        <div class="notice-box">
-          <strong>Transparent Early Access Validation:</strong> No checkout is active yet. We are measuring whether accounting practices prefer the <strong>$199/yr Practice License</strong> or the <strong>$149 One-Time Offline License</strong> before opening payment. Joining the list notifies you when the v0.2 build (multi-file batch drop + numeric Excel <code>=SUM()</code> formulas) ships.
-        </div>
       </div>
     </section>
 
     <section id="faq" class="section">
-      <div class="container">
-        <div class="section-kicker">Accounting Firm Due Diligence</div>
-        <h2>Questions Managing Partners Ask Before Adopting CentClear</h2>
-        <p class="section-lead">
-          Direct answers on client data security, how CentClear fits beside A2X/Link My Books, regional Xero/QBO import rules, and vendor continuity.
-        </p>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Managing partner due diligence</h2>
+          <p>Straight answers on zero-upload verification, coexistence with A2X/Link My Books, regional Xero/QBO import formatting, and vendor continuity.</p>
+        </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>How can we independently verify "Zero-Upload" before loading client CSVs?</summary>
-            <p>Open <code>centclear-workbench.html</code> locally, open your browser's DevTools Network tab (or switch on Airplane Mode / disconnect Wi-Fi completely), and run a full 4-channel reconciliation. The workbench is a self-contained single HTML file with zero external CDNs or telemetry — outbound financial data traffic is verifiably <strong>0 bytes</strong>.</p>
+            <summary>How can our firm independently verify "Zero-Upload" before loading real client CSVs?</summary>
+            <p>Open <code>centclear-workbench.html</code> locally, open DevTools Network (or turn on Airplane Mode / disconnect Wi-Fi completely), and run a full 4-channel reconciliation. The workbench is a self-contained single HTML file with zero external CDNs or telemetry — outbound financial data traffic is verifiably 0 bytes.</p>
           </details>
 
           <details class="faq-item" open>
             <summary>Why not claim to replace A2X or Link My Books for ongoing monthly clients?</summary>
-            <p>Because if your monthly retainer clients already pay for A2X/LMB automated daily sync, manual CSV downloads every month would waste staff hours. CentClear is purpose-built for the jobs monthly connectors handle poorly or price punitively: <strong>12–24 month historical catch-ups, closed-store cleanups, independent bank-deposit clearing audits, and fixed-fee Xero/QBO engagements</strong>.</p>
+            <p>If your monthly retainer clients already pay for A2X/LMB daily automated sync, manual CSV downloads every month waste staff hours. CentClear is built for the work monthly connectors price punitively or omit: 12–24 month historical catch-ups, closed-store cleanups, independent bank-deposit clearing audits, and fixed-fee Xero/QBO engagements.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Will our Xero and QuickBooks Online files actually import cleanly across regions?</summary>
-            <p>Yes. Xero exports strictly follow the official 10-column Manual Journal spec (<code>*Narration</code> through <code>TrackingOption2</code>), auto-split at <strong>&le;299 data rows per file</strong>, and include built-in tax presets for <strong>US, UK (<code>No VAT</code>), AU (<code>BAS Excluded</code>), NZ (<code>No GST</code>), and CA</strong> plus custom overrides. QBO exports support <code>Parent:Sub</code> sub-accounts, comma/semicolon delimiters, <code>&le;999</code> rows, and ship with a mandatory <code>QBO_PRE_IMPORT_CHECKLIST.md</code> (e.g. toggling off account numbers before import).</p>
+            <summary>Will Xero and QuickBooks Online accept the exported CSVs across regions?</summary>
+            <p>Yes. Xero exports follow the official 10-column Manual Journal header (<code>*Narration</code> through <code>TrackingOption2</code>), auto-split at &le;299 data rows per file, and include tax presets for US, UK (<code>No VAT</code>), AU (<code>BAS Excluded</code>), NZ (<code>No GST</code>), and CA plus custom overrides. QBO exports support <code>Parent:Sub</code> sub-accounts, comma/semicolon delimiters, &le;999 rows, and ship with a mandatory <code>QBO_PRE_IMPORT_CHECKLIST.md</code>.</p>
           </details>
 
           <details class="faq-item">
             <summary>What protects our practice if a solo developer stops maintaining the tool?</summary>
-            <p>Two safeguards: first, commercial license terms explicitly grant <strong>perpetual offline audit rights</strong> to every downloaded workbench and wheel build — with zero cloud dependency or remote kill-switch, your archived local builds continue running indefinitely for past tax audits. Second, the underlying integer-cent reconciliation engine is published under the <strong>MIT open-source license</strong> on GitHub.</p>
+            <p>Commercial terms grant perpetual offline audit rights to every downloaded workbench and wheel build — with zero cloud dependency or remote kill-switch, archived builds keep working indefinitely for tax audits. In addition, the underlying integer-cent reconciliation engine is published under the MIT open-source license on GitHub.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Do my bookkeepers need Python or terminal skills to run catch-ups?</summary>
-            <p>No. Bookkeepers only open one local HTML file in Chrome, Edge, or Safari, load saved per-client COA profiles (exportable as <code>.json</code> so the whole team shares identical mappings), drag in CSV/TSV files, and click download. Python CLI and Local MCP are strictly optional for technical managers or automation workflows.</p>
+            <summary>Do bookkeepers need Python or terminal skills to run catch-ups?</summary>
+            <p>No. Bookkeepers open one local HTML file in Chrome, Edge, or Safari, load shared per-client COA <code>.json</code> profiles, select CSV/TSV exports, and download Xero/QBO/CPA files. The Python CLI and Local MCP Server are strictly optional for technical managers or scripted automation.</p>
           </details>
 
           <details class="faq-item">
             <summary>What happens when Amazon introduces a new settlement fee description?</summary>
-            <p>CentClear is <strong>fail-closed by default</strong> — it never silently drops unknown Amazon rows or lets your journal go out of balance. The workbench immediately renders your Clearing Roll-Forward and Anomaly Log, highlights the unrecognized code, and lets staff map it to an existing COA account (saved to that client's profile) or explicitly route it to Suspense <code>899</code> for partner review.</p>
+            <p>CentClear fails closed by default so unknown Amazon rows are never silently dropped. The workbench renders the Clearing Roll-Forward and Anomaly Log, flags the unrecognized code, and lets staff map it to a client COA account (saved locally to that client's profile) or explicitly assign it to Suspense <code>899</code> for partner review.</p>
           </details>
         </div>
       </div>
@@ -559,8 +490,8 @@ centclear reconcile \
   </main>
 
   <footer>
-    <div class="container footer-row">
-      <span>CentClear · MIT Open-Source Core + Zero-Upload Offline Practice Suite</span>
+    <div class="wrap footer-row">
+      <span>CentClear — MIT Open-Source Core &amp; Zero-Upload Offline Practice Suite</span>
       <span><a href="https://github.com/twtschi/centclear" target="_blank" rel="noopener">github.com/twtschi/centclear</a></span>
     </div>
   </footer>
@@ -569,7 +500,7 @@ centclear reconcile \
     <div class="modal">
       <button class="modal-close" type="button" id="modal-close" aria-label="Close">&times;</button>
       <h3 id="modal-title">Request Early Access</h3>
-      <p class="modal-sub">No credit card required today. Tell us your preferred license and workflow so we prioritize the exact connectors your firm needs.</p>
+      <p class="modal-sub">No credit card required today. Tell us your preferred license and workflow so we prioritize the connectors your firm needs.</p>
 
       <form id="waitlist-form">
         <input class="hp-field" type="text" name="_hp" tabindex="-1" autocomplete="off">

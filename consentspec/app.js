@@ -111,17 +111,34 @@
     sendEvent(basePayload('page_view'));
   }
 
-  // 2. Interactive Hero code tabs
+  // 2. Interactive 3-state gcd wire inspector
+  document.querySelectorAll('[data-wire]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-wire');
+      document.querySelectorAll('[data-wire]').forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      document.querySelectorAll('[data-wire-panel]').forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-wire-panel') !== target;
+      });
+    });
+  });
+
+  // 3. Interactive CLI / API / MCP command tabs + Copy button
   var statusLabels = {
     cli: 'Live on GitHub (MIT)',
     api: 'Agency Pro · Early Access (EU)',
     mcp: 'Agency Pro · Early Access (MCP)'
   };
   var terminalStatus = document.getElementById('terminal-status');
+  var activeCodeTab = 'cli';
 
   document.querySelectorAll('.tab-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var target = btn.getAttribute('data-tab');
+      activeCodeTab = target;
       document.querySelectorAll('.tab-btn').forEach(function (b) {
         var active = b === btn;
         b.classList.toggle('active', active);
@@ -136,7 +153,22 @@
     });
   });
 
-  // 2b. Interactive White-Label Report Showcase tabs
+  var copyBtn = document.getElementById('copy-cli-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var activePre = document.querySelector('[data-panel="' + activeCodeTab + '"]');
+      if (!activePre) return;
+      var text = activePre.innerText || activePre.textContent || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          copyBtn.textContent = 'Copied';
+          setTimeout(function () { copyBtn.textContent = 'Copy'; }, 1400);
+        }).catch(function () {});
+      }
+    });
+  }
+
+  // 4. Interactive White-Label Report Showcase tabs
   document.querySelectorAll('.report-tab').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var target = btn.getAttribute('data-report');
@@ -151,7 +183,7 @@
     });
   });
 
-  // 3. Painted-Door CTA & Early Access modal
+  // 5. Painted-Door CTA & Early Access modal
   var modal = document.getElementById('waitlist-modal');
   var closeBtn = document.getElementById('modal-close');
   var form = document.getElementById('waitlist-form');

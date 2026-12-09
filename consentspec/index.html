@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ConsentSpec — Google Consent Mode v2 CI, White-Label Audits &amp; Agency Pro</title>
-  <meta name="description" content="Deterministic Playwright CI verification for Google Consent Mode v2 (gcs/gcd), GA4, Meta Pixel, and dataLayer. Free MIT CLI on GitHub + Agency Pro white-label audits, Hosted EU API, and MCP Server Early Access.">
+  <title>ConsentSpec — Google Consent Mode v2 CI Contract Testing</title>
+  <meta name="description" content="Deterministic Playwright CI verification for Google Consent Mode v2 (gcs/gcd), GA4, Meta Pixel, and window.dataLayer. Open-source MIT Core on GitHub and Agency Pro white-label audits.">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -12,24 +12,19 @@
     <div class="container nav">
       <a class="brand" href="#">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="32" height="32" rx="8" fill="#1d4ed8"/>
-            <path d="M16 5.5L24.5 9V15.6C24.5 21.1 20.9 25.4 16 27C11.1 25.4 7.5 21.1 7.5 15.6V9L16 5.5Z" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M12.2 16.2L14.8 18.8L20.2 13.2" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24" rx="4" fill="#09090b"/>
+            <path d="M7 12.5L10.3 15.8L17.2 8.8" stroke="#ffffff" stroke-width="2.2" stroke-linecap="square"/>
           </svg>
         </span>
         <span>ConsentSpec</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a class="hide-sm" href="#deliverables">Deliverables</a>
-        <a class="hide-sm" href="#compare">Compare</a>
-        <a class="hide-sm" href="#roi">Agency ROI</a>
+        <a class="hide-sm" href="#reports">Reports</a>
+        <a class="hide-sm" href="#specs">Specs</a>
         <a class="hide-sm" href="#pricing">Pricing</a>
         <a class="hide-sm" href="#faq">FAQ</a>
-        <a class="nav-gh" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          <span>GitHub</span>
-        </a>
+        <a href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">GitHub</a>
         <button class="btn btn-primary btn-sm"
           data-cta="nav_early_access"
           data-plan="agency_pro_monthly"
@@ -42,73 +37,158 @@
   </header>
 
   <main>
-    <div class="hero-wrap">
-      <section class="container hero">
-        <div>
-          <div class="hero-eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>MIT Core Live on GitHub · Agency Pro Early Access</span>
-          </div>
-          <h1>Stop shipping broken Consent Mode v2 to client storefronts.</h1>
-          <p class="hero-sub">
-            Built for analytics agencies managing 5–50 client sites. Run deterministic 3-state Playwright checks (Pre-Consent, Reject All, Accept All) to decode wire <code>gcs</code>/<code>gcd</code> flags, block pre-consent Meta Pixel leaks in Staging CI, and export client-ready white-label PDFs.
-          </p>
-          <div class="hero-actions">
-            <button class="btn btn-primary"
-              data-cta="hero_api_mcp"
-              data-plan="agency_pro_monthly"
-              data-price="$49/mo"
-              data-feature="Hosted Audit API (EU Nodes) + MCP Server">
-              Request Early Access ($49/mo)
-            </button>
-            <a class="btn btn-hero-secondary" href="#deliverables">
-              View White-Label Report
-            </a>
-          </div>
-          <div class="hero-note">
-            <strong>No credit card required today.</strong> Try the open-source MIT CLI right now, or join Cohort 1 to lock Founding Agency rates.
-          </div>
+    <section class="container hero">
+      <div class="hero-top">
+        <h1>Verify Google Consent Mode v2 in CI before client tags break.</h1>
+        <p class="hero-lead">
+          Deterministic Playwright contract testing for analytics agencies managing 5–50 storefronts. Decode live GA4 <code>gcs</code> and 9-state <code>gcd</code> wire strings across Pre-Consent, Reject All, and Accept All, block pre-consent Meta Pixel leaks on private staging, and generate client-ready white-label PDFs.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary"
+            data-cta="hero_api_mcp"
+            data-plan="agency_pro_monthly"
+            data-price="$49/mo"
+            data-feature="Hosted Audit API (EU Nodes) + MCP Server">
+            Request Agency Pro ($49/mo)
+          </button>
+          <a class="btn btn-outline" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">
+            Clone MIT Core on GitHub
+          </a>
+        </div>
+        <p class="hero-meta">
+          MIT Core CLI is live on GitHub today. Agency Pro Early Access requires no credit card and opens in cohorts.
+        </p>
+      </div>
 
-          <div class="hero-metrics">
-            <div class="hero-metric">
-              <strong>9-State <code>gcd</code></strong>
-              <span>Wire decoder (<code>l/p/q/r/t/u/v/m/n</code>)</span>
-            </div>
-            <div class="hero-metric">
-              <strong>3 Isolated States</strong>
-              <span>Pre-Consent · Reject · Accept</span>
-            </div>
-            <div class="hero-metric">
-              <strong>42+ CMPs (Pro)</strong>
-              <span>Shadow DOM, iframes &amp; 2-layer</span>
-            </div>
+      <!-- Signature Element: Live Interactive 3-State GCD Packet Transition Inspector -->
+      <div class="wire-inspector" aria-label="Interactive three-state gcd wire transition inspector">
+        <div class="wire-header">
+          <span class="wire-title">Interactive 3-State Wire Inspector (GA4 /g/collect gcd decoder)</span>
+          <span class="mono">Select a phase to inspect decoded v2 signals</span>
+        </div>
+
+        <div class="wire-states" role="tablist" aria-label="Consent audit phases">
+          <button class="wire-state-btn active" type="button" role="tab" aria-selected="true" data-wire="pre">
+            <span class="wire-step-num"><span>1. Pre-Consent Load</span><span class="wire-tag pass">DENIED</span></span>
+            <span class="wire-packet mono">gcd=13p3pPp2p5l1</span>
+            <span class="wire-sub">0 Meta /tr hits, 0 _fbp cookies</span>
+          </button>
+          <button class="wire-state-btn" type="button" role="tab" aria-selected="false" data-wire="reject">
+            <span class="wire-step-num"><span>2. After Reject All</span><span class="wire-tag pass">HELD</span></span>
+            <span class="wire-packet mono">gcd=13q3q3q3q5l1</span>
+            <span class="wire-sub">Denial locked (or 0 hits sent)</span>
+          </button>
+          <button class="wire-state-btn" type="button" role="tab" aria-selected="false" data-wire="accept">
+            <span class="wire-step-num"><span>3. After Accept All</span><span class="wire-tag pass">GRANTED</span></span>
+            <span class="wire-packet mono">gcd=13r3r3r2r5l1</span>
+            <span class="wire-sub">4/4 v2 granted + event_id dedup</span>
+          </button>
+        </div>
+
+        <div class="wire-detail-wrap" data-wire-panel="pre">
+          <table class="signal-table">
+            <thead>
+              <tr>
+                <th>Consent Signal</th>
+                <th>Wire Code</th>
+                <th>Default</th>
+                <th>Update</th>
+                <th>Effective</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">ad_storage</td><td class="mono">p</td><td>denied</td><td>not_set</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">analytics_storage</td><td class="mono">p</td><td>denied</td><td>not_set</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">ad_user_data</td><td class="mono">p</td><td>denied</td><td>not_set</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">ad_personalization</td><td class="mono">p</td><td>denied</td><td>not_set</td><td class="state-denied">denied</td></tr>
+            </tbody>
+          </table>
+          <div class="wire-verdict">
+            <div class="wire-verdict-label">Pre-Consent Assertions</div>
+            <p>Init-script hook confirms <code class="mono">gtag('consent', 'default')</code> runs before <code class="mono">gtm.js</code> or GTM sandboxed CMP templates enforce <code class="mono">p</code> on the wire.</p>
+            <p>Fails CI immediately if <code class="mono">facebook.com/tr</code> fires or <code class="mono">_fbp</code>, <code class="mono">_ga</code>, <code class="mono">_gcl_au</code> cookies appear before opt-in.</p>
           </div>
         </div>
 
-        <div class="terminal" aria-label="Interactive CLI, API, and MCP examples">
-          <div class="terminal-bar">
-            <div class="tabs" role="tablist">
-              <button class="tab-btn active" role="tab" aria-selected="true" data-tab="cli">MIT CLI</button>
-              <button class="tab-btn" role="tab" aria-selected="false" data-tab="api">Hosted API</button>
-              <button class="tab-btn" role="tab" aria-selected="false" data-tab="mcp">MCP Server</button>
-            </div>
-            <span class="terminal-status" id="terminal-status">Live on GitHub (MIT)</span>
+        <div class="wire-detail-wrap" data-wire-panel="reject" hidden>
+          <table class="signal-table">
+            <thead>
+              <tr>
+                <th>Consent Signal</th>
+                <th>Wire Code</th>
+                <th>Default</th>
+                <th>Update</th>
+                <th>Effective</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">ad_storage</td><td class="mono">q</td><td>denied</td><td>denied</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">analytics_storage</td><td class="mono">q</td><td>denied</td><td>denied</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">ad_user_data</td><td class="mono">q</td><td>denied</td><td>denied</td><td class="state-denied">denied</td></tr>
+              <tr><td class="mono">ad_personalization</td><td class="mono">q</td><td>denied</td><td>denied</td><td class="state-denied">denied</td></tr>
+            </tbody>
+          </table>
+          <div class="wire-verdict">
+            <div class="wire-verdict-label">After Reject All Assertions</div>
+            <p>Runs in a fresh isolated browser context. Clicks direct Reject or navigates two-layer preference modals, Open Shadow DOM roots, and cross-origin iframes.</p>
+            <p>Passes when wire <code class="mono">gcd</code> stays <code class="mono">q</code> (denied) or tags are blocked with 0 hits and 0 marketing cookies.</p>
           </div>
+        </div>
 
-          <pre data-panel="cli"><span class="k-dim"># Live today — clone, build &amp; run 30s offline demo</span>
+        <div class="wire-detail-wrap" data-wire-panel="accept" hidden>
+          <table class="signal-table">
+            <thead>
+              <tr>
+                <th>Consent Signal</th>
+                <th>Wire Code</th>
+                <th>Default</th>
+                <th>Update</th>
+                <th>Effective</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">ad_storage</td><td class="mono">r</td><td>denied</td><td>granted</td><td class="state-granted">granted</td></tr>
+              <tr><td class="mono">analytics_storage</td><td class="mono">r</td><td>denied</td><td>granted</td><td class="state-granted">granted</td></tr>
+              <tr><td class="mono">ad_user_data</td><td class="mono">r</td><td>denied</td><td>granted</td><td class="state-granted">granted</td></tr>
+              <tr><td class="mono">ad_personalization</td><td class="mono">r</td><td>denied</td><td>granted</td><td class="state-granted">granted</td></tr>
+            </tbody>
+          </table>
+          <div class="wire-verdict">
+            <div class="wire-verdict-label">After Accept All Assertions</div>
+            <p>Verifies transition to <code class="mono">r</code> across all four v2 signals, parses batched GA4 <code class="mono">POST /g/collect</code> bodies, and checks declarative <code class="mono">consentspec.yaml</code> event schemas.</p>
+            <p>Agency Pro extends this phase with multi-step checkout funnels, unhashed PII detection, and GA4/Meta <code class="mono">event_id</code> deduplication checks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flat Copyable CLI / API / MCP Command Spec -->
+      <div class="cli-box" aria-label="Runnable CLI and Early Access API/MCP commands">
+        <div class="cli-bar">
+          <div class="tabs" role="tablist">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="cli">MIT CLI</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="api">Hosted API</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="mcp">MCP Server</button>
+          </div>
+          <div class="cli-bar-right">
+            <span class="cli-status" id="terminal-status">Live on GitHub (MIT)</span>
+            <button class="copy-btn" type="button" id="copy-cli-btn">Copy</button>
+          </div>
+        </div>
+
+        <pre data-panel="cli"><span class="k-dim"># Live today — build from source &amp; run 30s demo</span>
 git clone https://github.com/twtschi/consentspec.git
 cd consentspec &amp;&amp; npm install &amp;&amp; npm run build
 npm run demo
 
-<span class="k-dim"># Run against any staging URL or YAML spec</span>
+<span class="k-dim"># Audit a staging URL or YAML contract</span>
 node dist/cli.js check \
   --config examples/consentspec.yaml --format text
 
 <span class="k-ok">ConsentSpec Audit [PASS]</span> — CMP: Custom CMP
 <span class="k-ok">GCD Wire:</span> pre=13p3p3p3p5l1 | rej=13q3q3q3q5l1
-          acc=13r3r3r3r5l1  (0 errors · exit 0)</pre>
+          acc=13r3r3r3r5l1  (0 errors, exit 0)</pre>
 
-          <pre data-panel="api" hidden><span class="k-dim"># Early Access · EU nodes (Frankfurt / Dublin)</span>
+        <pre data-panel="api" hidden><span class="k-dim"># Early Access Cohort 1 — EU nodes (DE / IE)</span>
 curl -X POST https://api.consentspec.dev/v1/audits \
   -H "Authorization: Bearer $CONSENTSPEC_KEY" \
   -d '{
@@ -118,10 +198,10 @@ curl -X POST https://api.consentspec.dev/v1/audits \
     "report": "whitelabel_pdf"
   }'
 
-<span class="k-ok">→ 200 OK</span>  grade="A" (100/100) · errors=0
-<span class="k-key">pdf_url:</span>  ".../northstar-audit-2026-12.pdf"</pre>
+<span class="k-ok">200 OK</span>  grade="A" (100/100) · errors=0
+<span class="k-key">pdf_url:</span> ".../northstar-audit-2026-12.pdf"</pre>
 
-          <pre data-panel="mcp" hidden><span class="k-dim"># Early Access · Claude / Cursor MCP Tool Call</span>
+        <pre data-panel="mcp" hidden><span class="k-dim"># Early Access Cohort 1 — Claude / Cursor MCP</span>
 {
   <span class="k-key">"tool"</span>: "consentspec.audit_site",
   <span class="k-key">"arguments"</span>: {
@@ -131,430 +211,302 @@ curl -X POST https://api.consentspec.dev/v1/audits \
   }
 }
 
-<span class="k-ok">✓ pre_consent:</span>  gcd=13p3pPp2p5l1 (all denied)
-<span class="k-ok">✓ after_reject:</span> 0 Meta hits · 0 _fbp cookies
-<span class="k-bad">✗ after_accept:</span> purchase event_id mismatch</pre>
-        </div>
-      </section>
-    </div>
+<span class="k-ok">PASS</span> pre_consent:  gcd=13p3pPp2p5l1 (denied)
+<span class="k-ok">PASS</span> after_reject: 0 Meta hits, 0 _fbp cookies
+<span class="k-bad">FAIL</span> after_accept: purchase event_id mismatch</pre>
+      </div>
+    </section>
 
-    <!-- Real Deliverables Visual Showcase -->
-    <section id="deliverables" class="section-alt">
+    <!-- Single-Column Real White-Label Report Showcase -->
+    <section id="reports" class="section-subtle">
       <div class="container">
-        <span class="section-kicker">Real Output · Zero Mockups</span>
-        <h2>See the exact white-label reports your clients receive</h2>
+        <h2>Actual white-label audit reports</h2>
         <p class="section-lead">
-          Every preview below is rendered directly from ConsentSpec Agency Pro's local audit output — complete with your agency logo, plain-English <code>gcd</code> wire transition tables, 3-state real browser screenshots, and copy-paste GTM remediation snippets.
+          Rendered directly from ConsentSpec Agency Pro local test runs with custom SVG branding, 3-state browser evidence, decoded <code>gcd</code> wire tables, and copy-paste GTM fixes.
         </p>
 
-        <div class="report-tabs" role="tablist" aria-label="Sample audit reports">
-          <button class="report-tab active" role="tab" aria-selected="true" data-report="compliant">
-            <span class="dot-pass" aria-hidden="true"></span>
-            Live Cookiebot Audit (100/100 · Pass)
+        <div class="report-bar">
+          <div class="report-tabs" role="tablist" aria-label="Sample audit reports">
+            <button class="report-tab active" type="button" role="tab" aria-selected="true" data-report="compliant">
+              <span class="status-dot dot-pass" aria-hidden="true"></span>
+              Live Cookiebot (100/100 Pass)
+            </button>
+            <button class="report-tab" type="button" role="tab" aria-selected="false" data-report="leak">
+              <span class="status-dot dot-fail" aria-hidden="true"></span>
+              Staging Meta + PII + Dedup Leak (7 Findings)
+            </button>
+            <button class="report-tab" type="button" role="tab" aria-selected="false" data-report="funnel">
+              <span class="status-dot dot-info" aria-hidden="true"></span>
+              4-Step E-Commerce Checkout Funnel
+            </button>
+          </div>
+          <button class="btn btn-outline btn-sm"
+            data-cta="deliverable_compliant_cta"
+            data-plan="agency_pro_monthly"
+            data-price="$49/mo"
+            data-feature="42+ CMP Library + Whitelabel PDF Reports">
+            Request Pro Reports
           </button>
-          <button class="report-tab" role="tab" aria-selected="false" data-report="leak">
-            <span class="dot-fail" aria-hidden="true"></span>
-            Staging Meta + PII + Dedup Leak (7 Findings)
-          </button>
-          <button class="report-tab" role="tab" aria-selected="false" data-report="funnel">
-            <span class="dot-info" aria-hidden="true"></span>
-            4-Step E-Commerce Funnel + CAPI Dedup
-          </button>
         </div>
 
-        <!-- Panel 1: Compliant Live Cookiebot Report -->
-        <div class="showcase-grid" data-report-panel="compliant">
-          <div class="report-frame">
-            <div class="report-chrome">
-              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="report-chrome-title mono">northstar-cookiebot-live-audit.pdf · Page 1 of 1</span>
-              <span class="pill-mini pill-pass">100/100 (A)</span>
-            </div>
-            <img src="./assets/report-compliant-preview.png" alt="ConsentSpec white-label PDF audit report showing 100/100 compliant score, Cookiebot CMP detection, gcd transition matrix 13p3pPp2p5l1 to 13r3r3r2r5l1, and 3-state browser captures" width="1840" height="1518">
+        <div class="report-stage" data-report-panel="compliant">
+          <div class="report-fact-strip">
+            <span><strong>Target:</strong> <code class="mono">cookiebot.com</code> &nbsp;|&nbsp; <strong>CMP:</strong> Cookiebot &nbsp;|&nbsp; <strong>Wire:</strong> <code class="mono">13p3pPp2p5l1 -&gt; 0 hits -&gt; 13r3r3r2r5l1</code></span>
+            <span class="fact-result-pass mono">100/100 (A) · 0 errors</span>
           </div>
-          <aside class="report-sidebar">
-            <div class="insight-card">
-              <span class="pill-mini pill-pass">Client-Ready Deliverable</span>
-              <h3>Zero-jargon proof for CMOs &amp; DPOs</h3>
-              <p>Translates cryptic GA4 <code>gcd</code> strings into a scannable compliance scorecard with visual 3-state browser captures.</p>
-              <ul class="signal-list">
-                <li><strong>Wire verified:</strong> <code>13p3pPp2p5l1</code> &rarr; <code>13r3r3r2r5l1</code> across all 4 v2 signals.</li>
-                <li><strong>Zero false positives:</strong> Recognizes GTM sandboxed CMP templates without falsely flagging <code>GCM_DEFAULT_MISSING</code>.</li>
-                <li><strong>100% white-label:</strong> Your SVG logo, brand color, and footer — zero ConsentSpec branding.</li>
-              </ul>
-            </div>
-            <div class="insight-card">
-              <h3>Built for monthly retainers &amp; pre-launch sign-off</h3>
-              <p>Generate single-page A4 PDFs offline across 15+ client properties in one batch run, or trigger per-PR diff comments in GitHub Actions.</p>
-              <button class="btn btn-primary btn-sm" style="width:100%;"
-                data-cta="deliverable_compliant_cta"
-                data-plan="agency_pro_monthly"
-                data-price="$49/mo"
-                data-feature="42+ CMP Library + Whitelabel PDF Reports">
-                Request Agency Pro Early Access
-              </button>
-            </div>
-          </aside>
+          <div class="report-img-wrap">
+            <img src="./assets/report-compliant-preview.png" alt="ConsentSpec white-label audit report showing 100/100 compliant score, Cookiebot CMP detection, gcd transition 13p3pPp2p5l1 to 13r3r3r2r5l1, and three-state browser screenshots" width="1840" height="1518">
+          </div>
         </div>
 
-        <!-- Panel 2: Staging Leak & PII / Dedup Audit -->
-        <div class="showcase-grid" data-report-panel="leak" hidden>
-          <div class="report-frame">
-            <div class="report-chrome">
-              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="report-chrome-title mono">acme-staging-checkout-audit.pdf · Action Required</span>
-              <span class="pill-mini pill-fail">7 Findings</span>
-            </div>
-            <img src="./assets/report-leak-preview.png" alt="ConsentSpec staging checkout audit catching META_PRECONSENT_LEAK, _fbp cookie leaks, unhashed PII email and phone leaks, Meta CAPI event_id mismatch, and GTM fix snippets" width="1840" height="2700">
+        <div class="report-stage" data-report-panel="leak" hidden>
+          <div class="report-fact-strip">
+            <span><strong>Target:</strong> <code class="mono">staging.acme-commerce.example/checkout</code> &nbsp;|&nbsp; <strong>Detections:</strong> Meta leak, _fbp, PII email/phone, event_id mismatch</span>
+            <span class="fact-result-fail mono">0/100 (F) · 7 findings</span>
           </div>
-          <aside class="report-sidebar">
-            <div class="insight-card">
-              <span class="pill-mini pill-fail">Pre-Release CI Gate</span>
-              <h3>Catches the leaks Tag Assistant misses</h3>
-              <p>Run against private staging checkouts before deployment to block regressions that burn ad spend or violate GDPR.</p>
-              <ul class="signal-list">
-                <li><strong>Meta &amp; Cookie leaks:</strong> Flags <code>facebook.com/tr</code> hits and <code>_fbp</code> set before consent or after Reject All.</li>
-                <li><strong>Unhashed PII guard:</strong> Detects plaintext emails &amp; phone numbers in GA4 query/POST payloads.</li>
-                <li><strong>CAPI dedup check:</strong> Catches mismatched GA4 <code>purchase</code> vs. Meta <code>Purchase</code> <code>event_id</code> values.</li>
-                <li><strong>Exact GTM fixes:</strong> Includes copy-paste Consent Settings &amp; CMP event snippets right below findings.</li>
-              </ul>
-            </div>
-            <div class="insight-card">
-              <h3>Works on localhost &amp; private staging</h3>
-              <p>Public cloud scanners cannot reach behind VPNs or PR preview environments. ConsentSpec verifies every commit before merge.</p>
-              <button class="btn btn-primary btn-sm" style="width:100%;"
-                data-cta="deliverable_leak_cta"
-                data-plan="agency_pro_monthly"
-                data-price="$49/mo"
-                data-feature="42+ CMP Library + Whitelabel PDF Reports">
-                Get Early Access ($49/mo)
-              </button>
-            </div>
-          </aside>
+          <div class="report-img-wrap">
+            <img src="./assets/report-leak-preview.png" alt="ConsentSpec staging checkout audit flagging META_PRECONSENT_LEAK, _fbp cookie leaks, unhashed PII email and phone leaks, Meta CAPI event_id mismatch, and GTM fix snippets" width="1840" height="2700">
+          </div>
         </div>
 
-        <!-- Panel 3: 4-Step E-Commerce Checkout Funnel -->
-        <div class="showcase-grid" data-report-panel="funnel" hidden>
-          <div class="report-frame">
-            <div class="report-chrome">
-              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="report-chrome-title mono">nordicgear-4step-funnel-audit.pdf · Page 1 of 1</span>
-              <span class="pill-mini pill-pass">Funnel Verified</span>
-            </div>
-            <img src="./assets/report-funnel-preview.png" alt="ConsentSpec 4-step e-commerce checkout funnel audit verifying view_item, add_to_cart, begin_checkout, and purchase with matched GA4 and Meta event_id deduplication" width="1840" height="2050">
+        <div class="report-stage" data-report-panel="funnel" hidden>
+          <div class="report-fact-strip">
+            <span><strong>Target:</strong> <code class="mono">staging.nordicgear.example</code> &nbsp;|&nbsp; <strong>Journey:</strong> view_item -&gt; add_to_cart -&gt; begin_checkout -&gt; purchase</span>
+            <span class="fact-result-pass mono">100/100 (A) · CAPI event_id matched</span>
           </div>
-          <aside class="report-sidebar">
-            <div class="insight-card">
-              <span class="pill-mini pill-blue">Multi-Step Journeys</span>
-              <h3>Beyond homepage-only cookie scans</h3>
-              <p>Drive real post-consent checkout journeys from PDP to order confirmation and verify every revenue event fires with matching values.</p>
-              <ul class="signal-list">
-                <li><strong>Full funnel assertions:</strong> <code>view_item</code> &rarr; <code>add_to_cart</code> &rarr; <code>begin_checkout</code> &rarr; <code>purchase</code>.</li>
-                <li><strong>Cross-channel parity:</strong> Confirms currency, value, and shared <code>event_id</code> (<code>evt_atc_1</code>, <code>evt_buy_1</code>) across GA4 &amp; Meta Pixel.</li>
-                <li><strong>Snapshot Baseline Diff:</strong> Alerts in PR comments when a release drops an event or downgrades <code>gcd</code>.</li>
-              </ul>
-            </div>
-            <div class="insight-card">
-              <h3>Built for e-commerce tracking teams</h3>
-              <p>Stop finding out a theme update broke <code>purchase</code> tracking three weeks after Meta ROAS tanked.</p>
-              <button class="btn btn-primary btn-sm" style="width:100%;"
-                data-cta="deliverable_funnel_cta"
-                data-plan="agency_pro_monthly"
-                data-price="$49/mo"
-                data-feature="GitHub Action + Baseline Diff CI">
-                Request Funnel CI Early Access
-              </button>
-            </div>
-          </aside>
-        </div>
-
-        <div class="wire-strip" aria-label="Consent Mode v2 gcd transition summary">
-          <div class="wire-step">
-            <div class="wire-step-label">1. Pre-Consent Load</div>
-            <div class="wire-code mono">gcd=13p3pPp2p5l1</div>
-            <div class="wire-desc">All 4 v2 signals default <strong>denied</strong> (<code>p</code>); 0 Meta Pixel hits; 0 <code>_fbp</code>/<code>_ga</code> cookies.</div>
-          </div>
-          <div class="wire-step">
-            <div class="wire-step-label">2. After Reject All</div>
-            <div class="wire-code mono">gcd=13q3q3q3q5l1 / 0 hits</div>
-            <div class="wire-desc">Denial maintained (<code>q</code>) or tags fully blocked across 1-click, 2-layer, Shadow DOM, and iframe CMPs.</div>
-          </div>
-          <div class="wire-step">
-            <div class="wire-step-label">3. After Accept All</div>
-            <div class="wire-code mono">gcd=13r3r3r2r5l1</div>
-            <div class="wire-desc">Clean transition to <strong>granted</strong> (<code>r</code>); GA4 &amp; Meta funnel events verified with deduplicated <code>event_id</code>.</div>
+          <div class="report-img-wrap">
+            <img src="./assets/report-funnel-preview.png" alt="ConsentSpec four-step e-commerce checkout funnel audit verifying view_item, add_to_cart, begin_checkout, and purchase with matched GA4 and Meta event_id deduplication" width="1840" height="2050">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Pillars -->
-    <section id="capabilities">
+    <!-- Borderless 2-Column Technical Spec List + Flat 15-Client ROI Formula Bar -->
+    <section id="specs">
       <div class="container">
-        <span class="section-kicker">Architecture</span>
-        <h2>Why agencies layer Agency Pro on top of the MIT CLI</h2>
+        <h2>Technical scope and agency economics</h2>
         <p class="section-lead">
-          The MIT Core CLI is great for one repo on your laptop. Managing 10–50 client storefronts breaks down when every client uses a different CMP, needs checkout funnel checks, and expects polished monthly compliance reports.
+          The MIT Core CLI handles single-site checks cleanly. Agency Pro adds the operational layer required across 10–50 client storefronts.
         </p>
-        <div class="grid-3">
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
-            <span class="badge-tag">42+ Managed CMPs</span>
-            <h3>Shadow DOM, Cross-Origin iframes &amp; 2-Layer Flows</h3>
-            <p>Auto-detects Cookiebot, OneTrust, Usercentrics v2, Didomi, Axeptio, Complianz, Shopify Privacy, and 35+ more — without hand-maintaining brittle selectors in every client repo.</p>
-          </article>
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            </div>
-            <span class="badge-tag">Client Deliverables</span>
-            <h3>White-Label PDF + Baseline Diff + PR Comments</h3>
-            <p>Turn raw audit runs into client-branded A4 PDFs, JUnit XML, Slack/webhook alerts, and PR regression diffs that pinpoint dropped events or newly leaked cookies.</p>
-          </article>
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </div>
-            <span class="badge-tag">Early Access · EU Nodes &amp; MCP</span>
-            <h3>Hosted EU Audit API &amp; Remote MCP Server</h3>
-            <p>Skip Playwright container maintenance and US-to-EU geo-blocking. Trigger audits from GitHub Actions, n8n, Claude, or Cursor via our Cohort 1 EU API &amp; MCP endpoints.</p>
-          </article>
+
+        <div class="spec-grid">
+          <div class="spec-row">
+            <h3>42+ managed CMP definitions <span class="spec-tag">Built (Pro)</span></h3>
+            <p>Auto-detects Cookiebot, OneTrust, Usercentrics v2, Didomi, Axeptio, Complianz, Shopify Privacy, and 35+ more across Open Shadow DOM, cross-origin iframes, and two-layer Reject flows.</p>
+          </div>
+          <div class="spec-row">
+            <h3>Private staging and PR regression gates <span class="spec-tag">Built (Pro)</span></h3>
+            <p>Runs against localhost, VPN staging, and pull-request previews where public cloud scanners cannot reach. Outputs Baseline Snapshot Diffs, JUnit XML, Slack webhooks, and actionable PR summaries.</p>
+          </div>
+          <div class="spec-row">
+            <h3>Checkout funnels, PII and CAPI dedup <span class="spec-tag">Built (Pro)</span></h3>
+            <p>Drives post-accept journeys from PDP to purchase, catches plaintext emails or phone numbers in GA4 requests, and verifies matching <code class="mono">event_id</code> values across GA4 and Meta Pixel.</p>
+          </div>
+          <div class="spec-row">
+            <h3>White-label A4 PDF deliverables <span class="spec-tag">Built (Pro)</span></h3>
+            <p>Exports single-page client-branded PDF/HTML reports with custom SVG logo, brand color, 3-state browser captures, plain-English <code class="mono">gcd</code> tables, and copy-paste GTM remediation snippets.</p>
+          </div>
+          <div class="spec-row">
+            <h3>Hosted EU Audit API (Frankfurt / Dublin) <span class="spec-tag">Cohort 1 Early Access</span></h3>
+            <p>Eliminates local Playwright binaries and US-to-EU proxy management for geo-locked European banners. Local <code class="mono">--proxy</code> support is already available in the CLI suite today.</p>
+          </div>
+          <div class="spec-row">
+            <h3>Remote MCP Server and GitHub Action <span class="spec-tag">Cohort 1 Early Access</span></h3>
+            <p>Run site audits directly from Claude, Cursor, or a single workflow step without distributing local <code class="mono">.tgz</code> packages across 15 client repositories.</p>
+          </div>
+        </div>
+
+        <div class="roi-strip" aria-label="15-client agency monthly ROI comparison">
+          <div class="roi-cell">
+            <div class="roi-k">Manual GTM Preview QA (15 clients)</div>
+            <div class="roi-v mono">8.8–11.2 hr/mo</div>
+            <div class="roi-d">15 domains x 35–45 min/site across 3 consent states = $880–$1,120/mo at $100/hr analyst rate.</div>
+          </div>
+          <div class="roi-cell">
+            <div class="roi-k">In-house wrapper on MIT Core</div>
+            <div class="roi-v mono">15–25 hr build</div>
+            <div class="roi-d">$1,500–$2,500 upfront to build 42 CMPs, funnels, PII/dedup rules, and PDF output, plus selector upkeep.</div>
+          </div>
+          <div class="roi-cell">
+            <div class="roi-k">ConsentSpec Agency Pro</div>
+            <div class="roi-v mono">$49 / month</div>
+            <div class="roi-d">Breaks even in 30 minutes of analyst time per month, or pays for a full year from one $500 client audit.</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Honest 4-Way Comparison Table -->
-    <section id="compare" class="section-alt">
+    <!-- Unified Pricing & Comparison Matrix Table (ZERO pricing cards) -->
+    <section id="pricing" class="section-subtle">
       <div class="container">
-        <span class="section-kicker">Procurement Comparison</span>
-        <h2>How ConsentSpec compares to manual QA and cloud scanners</h2>
+        <h2>Plan comparison and pricing matrix</h2>
         <p class="section-lead">
-          An honest breakdown so technical directors can choose the right tool for their workflow — including where a public cloud scanner or free MIT CLI is the better fit.
+          Compare ConsentSpec side by side against manual Tag Assistant and public cloud scanners. Keep MIT Core free forever, or reserve Agency Pro Early Access with zero card required today.
         </p>
 
-        <div class="scroll-hint" aria-hidden="true">Swipe horizontally to compare all 4 options &rarr;</div>
+        <div class="scroll-hint" aria-hidden="true">Scroll horizontally to compare against Cloud SaaS &amp; Tag Assistant</div>
         <div class="table-wrap">
-          <table class="compare-table">
+          <table class="matrix-table">
             <thead>
               <tr>
                 <th>Capability</th>
-                <th>GTM Tag Assistant<span class="cell-note">Free · Manual</span></th>
-                <th>Cloud Scanner SaaS<span class="cell-note">e.g. AnalyticsProof €49/mo</span></th>
-                <th>ConsentSpec MIT Core<span class="cell-note">$0 · Live Today</span></th>
-                <th class="col-pro">ConsentSpec Agency Pro<span class="cell-note">$49/mo · Early Access</span></th>
+                <th class="col-pro">
+                  ConsentSpec Agency Pro
+                  <span class="col-price">$49 / mo</span>
+                  <span class="col-sub">Unlimited domains · Early Access</span>
+                </th>
+                <th>
+                  ConsentSpec MIT Core
+                  <span class="col-price">$0 / forever</span>
+                  <span class="col-sub">Live on GitHub today</span>
+                </th>
+                <th>
+                  Cloud Scanner SaaS
+                  <span class="col-price">€49 / mo</span>
+                  <span class="col-sub">e.g. AnalyticsProof</span>
+                </th>
+                <th>
+                  GTM Tag Assistant
+                  <span class="col-price">$0</span>
+                  <span class="col-sub">Manual browser ext.</span>
+                </th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Private Staging &amp; Localhost PR CI</strong></td>
+                <td><strong>Private staging &amp; localhost PR CI</strong></td>
+                <td class="cell-yes col-pro">Yes <span class="cell-note">PR CI + Baseline Diff + JUnit</span></td>
+                <td class="cell-yes">Yes <span class="cell-note">Local Playwright CLI</span></td>
+                <td class="cell-no">Public URLs only</td>
                 <td class="cell-no">Manual only</td>
-                <td class="cell-no">— <span class="cell-note">Public URLs only</span></td>
-                <td class="cell-yes">✓ <span class="cell-note">Local Playwright CLI</span></td>
-                <td class="cell-yes col-pro">✓ <span class="cell-note">PR CI + Baseline Diff + JUnit</span></td>
               </tr>
               <tr>
-                <td><strong>Automated 3-State Isolation (Pre / Reject / Accept)</strong></td>
+                <td><strong>3-state isolation (Pre / Reject / Accept)</strong></td>
+                <td class="cell-yes col-pro">Yes <span class="cell-note">With 3-state visual captures</span></td>
+                <td class="cell-yes">Yes</td>
+                <td class="cell-yes">Yes</td>
                 <td class="cell-no">Manual cookie clear</td>
-                <td class="cell-yes">✓</td>
-                <td class="cell-yes">✓</td>
-                <td class="cell-yes col-pro">✓ <span class="cell-note">With 3-state visual captures</span></td>
               </tr>
               <tr>
-                <td><strong>9-State <code>gcd</code> &amp; <code>gcs</code> Wire Decoding</strong></td>
-                <td>UI preview only</td>
+                <td><strong>9-state <code class="mono">gcd</code> &amp; <code class="mono">gcs</code> wire decoding</strong></td>
+                <td class="cell-yes col-pro">Yes <span class="cell-note">Plain-English table + GTM fixes</span></td>
+                <td class="cell-yes">Yes <span class="cell-note">Text &amp; JSON</span></td>
                 <td>Summary alerts</td>
-                <td class="cell-yes">✓ <span class="cell-note">Text &amp; JSON</span></td>
-                <td class="cell-yes col-pro">✓ <span class="cell-note">Plain-English matrix + fixes</span></td>
+                <td>UI preview only</td>
               </tr>
               <tr>
-                <td><strong>Managed CMP Library (Shadow DOM / iframes)</strong></td>
-                <td class="cell-no">—</td>
-                <td class="cell-yes">✓ Managed</td>
+                <td><strong>CMP library (Shadow DOM / iframes)</strong></td>
+                <td class="cell-yes col-pro">42+ CMPs <span class="cell-note">Built; 72h SLA on Founding</span></td>
                 <td>2 presets + custom CSS</td>
-                <td class="cell-yes col-pro">✓ 42+ CMPs <span class="cell-note">72h fix SLA (Founding)</span></td>
+                <td class="cell-yes">Managed</td>
+                <td class="cell-no">None</td>
               </tr>
               <tr>
-                <td><strong>Checkout Funnels + PII &amp; Meta CAPI Dedup</strong></td>
-                <td class="cell-no">Manual click-through</td>
-                <td class="cell-no">Limited / add-on</td>
+                <td><strong>Checkout funnels, PII &amp; CAPI dedup</strong></td>
+                <td class="cell-yes col-pro">Yes <span class="cell-note">Multi-step + PII + event_id</span></td>
                 <td class="cell-no">Single-URL rules</td>
-                <td class="cell-yes col-pro">✓ Multi-step + PII + <code>event_id</code></td>
+                <td class="cell-no">Limited / add-on</td>
+                <td class="cell-no">Manual click-through</td>
               </tr>
               <tr>
-                <td><strong>White-Label Client PDF / HTML Reports</strong></td>
-                <td class="cell-no">—</td>
+                <td><strong>White-label client PDF / HTML reports</strong></td>
+                <td class="cell-yes col-pro">Unlimited <span class="cell-note">Custom SVG logo &amp; colors</span></td>
+                <td class="cell-no">None</td>
                 <td>Higher tier / branded</td>
-                <td class="cell-no">—</td>
-                <td class="cell-yes col-pro">✓ Unlimited <span class="cell-note">Custom SVG logo &amp; colors</span></td>
+                <td class="cell-no">None</td>
               </tr>
               <tr>
-                <td><strong>Built-In EU Exit Nodes (Geo-Gated CMPs)</strong></td>
-                <td class="cell-no">Needs VPN</td>
-                <td class="cell-yes">✓ Live today</td>
+                <td><strong>Built-in EU exit nodes (geo-gated CMP)</strong></td>
+                <td class="col-pro"><strong>Cohort 1 rollout</strong> <span class="cell-note">Local --proxy built today</span></td>
                 <td class="cell-no">Bring EU runner</td>
-                <td class="col-pro"><strong>Rolling out Cohort 1</strong> <span class="cell-note">Local <code>--proxy</code> ready now</span></td>
+                <td class="cell-yes">Live today</td>
+                <td class="cell-no">Needs VPN</td>
               </tr>
               <tr>
-                <td><strong>Availability &amp; Delivery Today</strong></td>
-                <td>Live (Browser ext.)</td>
-                <td>Live SaaS</td>
-                <td class="cell-yes">Live on GitHub (MIT)</td>
-                <td class="col-pro"><strong>CLI Suite built; EU API &amp; MCP in Early Access</strong></td>
+                <td><strong>Hosted Audit API &amp; Remote MCP Server</strong></td>
+                <td class="col-pro"><strong>Cohort 1 rollout</strong> <span class="cell-note">Claude, Cursor &amp; GitHub Action</span></td>
+                <td class="cell-no">CLI only</td>
+                <td>Web dashboard / API</td>
+                <td class="cell-no">None</td>
+              </tr>
+              <tr class="action-row">
+                <td><strong>Get started</strong></td>
+                <td class="col-pro">
+                  <button class="btn btn-primary btn-sm"
+                    data-cta="pricing_pro_monthly"
+                    data-plan="agency_pro_monthly"
+                    data-price="$49/mo"
+                    data-feature="Hosted Audit API (EU Nodes) + MCP Server">
+                    Request Agency Pro ($49/mo)
+                  </button>
+                </td>
+                <td>
+                  <a class="btn btn-outline btn-sm" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">Clone MIT Core</a>
+                </td>
+                <td class="cell-no">External SaaS</td>
+                <td class="cell-no">Google Tag Manager</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div class="honest-callout">
-          <strong>Honest recommendation:</strong> If you only need zero-setup scanning of public European websites from a US laptop today without touching CI, a cloud SaaS with live EU nodes (like AnalyticsProof) is simpler right now. Choose <strong>ConsentSpec</strong> when you need <strong>private staging PR gates, checkout funnel &amp; PII/CAPI dedup assertions, unlimited runs, and white-label PDF deliverables</strong>.
+        <div class="founding-bar">
+          <div class="founding-info">
+            <strong>Founding Agency Annual — $299 / year (save 49% vs monthly, locked renewal rate)</strong>
+            <p>Includes everything in Agency Pro, priority 72-hour CMP selector break-fix SLA, direct Slack/Email onboarding, and a 14-day money-back guarantee once live billing opens.</p>
+          </div>
+          <button class="btn btn-dark"
+            data-cta="pricing_founding_annual"
+            data-plan="founding_agency_annual"
+            data-price="$299/yr"
+            data-feature="Founding Annual + 72h CMP Fix SLA">
+            Lock Founding Rate ($299/yr)
+          </button>
         </div>
-      </div>
-    </section>
 
-    <!-- 15-Client Agency ROI Math -->
-    <section id="roi" class="section-slate">
-      <div class="container">
-        <span class="section-kicker">Agency Economics</span>
-        <h2>The 15-client ROI math (why $49/mo beats DIY scripts)</h2>
-        <p class="section-lead">
-          For a 12-person analytics agency managing 15 active e-commerce or SaaS retainers, manual monthly consent spot-checks or maintaining an in-house wrapper quickly dwarfs a flat $49/mo subscription.
+        <p class="footnote-row">
+          <strong>Honest boundary:</strong> If you only need zero-setup scanning of public European websites from a US laptop today without CI integration, a cloud SaaS with live EU nodes (such as AnalyticsProof) is simpler right now. Choose ConsentSpec for private staging PR gates, checkout funnels, PII/CAPI dedup assertions, unlimited runs, and white-label PDFs. No card is collected on this page.
         </p>
-
-        <div class="roi-grid">
-          <div class="roi-card">
-            <div class="roi-label">Manual GTM Preview QA</div>
-            <div class="roi-value">8.8–11.2 hr/mo</div>
-            <p>15 client domains &times; 35–45 min/site (clear cookies, inspect Pre/Reject/Accept, verify <code>gcd</code>, screenshot &amp; write client recap) = <strong>$880–$1,120/mo</strong> in analyst time at $100/hr.</p>
-          </div>
-          <div class="roi-card">
-            <div class="roi-label">DIY Wrapper on MIT Core</div>
-            <div class="roi-value">15–25 hrs build</div>
-            <p>Building and maintaining 42 CMP presets (Shadow DOM + iframes), checkout journeys, PII regexes, CAPI dedup, Baseline Diff, and PDF layouts costs <strong>$1,500–$2,500</strong> upfront plus ongoing CMP breakage.</p>
-          </div>
-          <div class="roi-card roi-highlight">
-            <div class="roi-label">ConsentSpec Agency Pro</div>
-            <div class="roi-value">$49 / month</div>
-            <p>Breaks even after saving <strong>30 minutes</strong> of analyst time per month — or pays for an entire year from a single <strong>$500 client Consent Mode v2 health check</strong>.</p>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- Pricing -->
-    <section id="pricing">
+    <!-- Technical & Procurement FAQ -->
+    <section id="faq">
       <div class="container">
-        <span class="section-kicker">Transparent Pricing</span>
-        <h2>Start free on GitHub. Reserve Early Access only if Pro fits.</h2>
+        <h2>Technical and procurement FAQ</h2>
         <p class="section-lead">
-          No per-scan metering and no credit card collected today. We transparently separate what is live on GitHub right now from what opens with Agency Pro Cohort 1.
-        </p>
-
-        <div class="pricing-grid">
-          <div class="price-card">
-            <span class="avail-tag avail-live">Live Today on GitHub</span>
-            <h3>Core CLI (MIT)</h3>
-            <div class="price">$0 <span>/ forever</span></div>
-            <p class="price-sub">For solo engineers &amp; single-site CI checks</p>
-            <ul class="feature-list">
-              <li><span>Single-URL local Playwright 3-state audits</span></li>
-              <li><span>Full <code>gcs</code> &amp; 9-state <code>gcd</code> wire packet decoder</span></li>
-              <li><span>Cookiebot &amp; OneTrust presets + custom CSS/Shadow/iframe selectors</span></li>
-              <li><span>Text, JSON &amp; CI exit codes (<code>0</code>/<code>1</code>/<code>2</code>)</span></li>
-              <li><span>Built-in 30-second offline demo &amp; 22-test suite</span></li>
-            </ul>
-            <a class="btn btn-secondary" href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">
-              Clone Free on GitHub
-            </a>
-          </div>
-
-          <div class="price-card featured">
-            <span class="avail-tag avail-early">Early Access · Most Popular</span>
-            <h3>Agency Pro (Suite + API + MCP)</h3>
-            <div class="price">$49 <span>/ month</span></div>
-            <p class="price-sub">Unlimited client domains · Cancel anytime</p>
-            <ul class="feature-list">
-              <li><span><strong>42+ CMP library</strong> (Shadow DOM, cross-origin iframes, 2-layer) <span class="status-chip">Built</span></span></li>
-              <li><span><strong>White-label PDF/HTML reports</strong> + 3-state screenshots <span class="status-chip">Built</span></span></li>
-              <li><span><strong>Checkout funnels</strong> + PII leak &amp; Meta CAPI <code>event_id</code> dedup <span class="status-chip">Built</span></span></li>
-              <li><span><strong>Baseline Diff</strong> + PR Markdown, JUnit &amp; Webhook alerts <span class="status-chip">Built</span></span></li>
-              <li><span><strong>Hosted Audit API (EU nodes)</strong> + <strong>Remote MCP Server</strong> + GitHub Action <span class="status-chip">Cohort 1</span></span></li>
-            </ul>
-            <button class="btn btn-primary"
-              data-cta="pricing_pro_monthly"
-              data-plan="agency_pro_monthly"
-              data-price="$49/mo"
-              data-feature="Hosted Audit API (EU Nodes) + MCP Server">
-              Request Agency Pro ($49/mo)
-            </button>
-          </div>
-
-          <div class="price-card">
-            <span class="avail-tag avail-founding">Founding Cohort · Save 49%</span>
-            <h3>Founding Agency Annual</h3>
-            <div class="price">$299 <span>/ year</span></div>
-            <p class="price-sub">$24.92/mo billed annually once onboarded</p>
-            <ul class="feature-list">
-              <li><span>Everything in Agency Pro with locked renewal rate for life</span></li>
-              <li><span>Priority <strong>72-hour CMP selector break-fix SLA</strong></span></li>
-              <li><span><strong>14-day money-back guarantee</strong> after live billing starts</span></li>
-              <li><span>Direct Slack / Email onboarding with the maintainer</span></li>
-            </ul>
-            <button class="btn btn-dark"
-              data-cta="pricing_founding_annual"
-              data-plan="founding_agency_annual"
-              data-price="$299/yr"
-              data-feature="Founding Annual + 72h CMP Fix SLA">
-              Lock Founding Rate ($299/yr)
-            </button>
-          </div>
-        </div>
-
-        <div class="notice-box">
-          <strong>Transparent Early Access:</strong> No card is charged on this page. Submitting the Early Access form records your integration priority (EU Hosted API, Remote MCP, or GitHub Action) so we onboard Cohort 1 agencies in order and honor the locked Founding Agency rate.
-        </div>
-      </div>
-    </section>
-
-    <!-- Buyer FAQ -->
-    <section id="faq" class="section-alt">
-      <div class="container">
-        <span class="section-kicker">Technical &amp; Procurement FAQ</span>
-        <h2>Straight answers before you request Early Access</h2>
-        <p class="section-lead">
-          The key questions technical directors ask first about Playwright setup, EU geo-gating, roadmap honesty, and refunds.
+          The key questions technical directors ask first about Playwright setup, EU geo-gating, Early Access timing, and refunds.
         </p>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>Do we need Node 20 + Playwright Chromium on every client repo?</summary>
+            <summary>Do we need Node 20 and Playwright Chromium on every client repo?</summary>
             <div class="faq-body">
-              For the free <strong>MIT Core CLI</strong>, yes — it runs Playwright Chromium (<code>~300 MB</code>) locally or in your GitHub Actions runner so you can test private localhost/staging builds with zero data leaving your network. <strong>Agency Pro Cohort 1</strong> adds our Hosted Audit API &amp; Remote MCP Server (plus an official GitHub Action) so your repos stay lightweight when scanning reachable staging or live URLs.
+              For the free MIT Core CLI, yes: it runs local Playwright Chromium (~300 MB) in your workstation or GitHub Actions runner so private localhost/staging audits never leave your network. Agency Pro Cohort 1 adds our Hosted Audit API, Remote MCP Server, and official GitHub Action so client repos stay lightweight.
             </div>
           </details>
           <details class="faq-item">
             <summary>How does ConsentSpec handle EEA IP-geo-gated CMP banners?</summary>
             <div class="faq-body">
-              Setting browser locale/timezone headers alone will not trigger CMPs that hide banners strictly by client IP geolocation. Today, running ConsentSpec from an EU GitHub/self-hosted runner or passing an EU proxy (<code>--proxy</code>) handles strict IP geo-locking, and Pro explicitly warns when no CMP is detected under EEA checks instead of silently misreporting. Cohort 1's Hosted Audit API adds built-in Frankfurt &amp; Dublin EU exit nodes so US agencies don't need to manage proxies.
+              Locale and timezone headers alone cannot trigger CMPs that hide banners strictly by IP geolocation. Today, run ConsentSpec from an EU runner or pass an EU proxy via <code class="mono">--proxy</code> (the Pro suite warns explicitly when no CMP appears under EEA checks instead of fabricating a clean pass). Cohort 1 Hosted Audit API adds managed Frankfurt and Dublin exit nodes.
             </div>
           </details>
           <details class="faq-item">
-            <summary>Which capabilities are live today vs. opening in Early Access?</summary>
+            <summary>What works today vs. what rolls out in Early Access?</summary>
             <div class="faq-body">
-              <strong>Live today on GitHub (MIT):</strong> Single-URL 3-state Playwright audit CLI, <code>gcs</code>/9-state <code>gcd</code> wire decoder, Cookiebot/OneTrust + custom selectors (Shadow DOM/iframes/2-layer), Meta &amp; cookie leak detection, and the 30-second offline demo. <strong>Built in local Pro suite &amp; rolling out with Cohort 1:</strong> 42+ CMP presets, multi-step checkout funnels, PII &amp; CAPI <code>event_id</code> dedup, Baseline Diff, white-label A4 PDFs, Hosted EU API, Remote MCP Server, and official GitHub Action.
+              Live today on GitHub (MIT): single-URL 3-state Playwright audit CLI, <code class="mono">gcs</code> and 9-state <code class="mono">gcd</code> decoder, Cookiebot/OneTrust presets plus custom Shadow DOM/iframe/2-layer selectors, Meta and cookie leak checks, and the 30-second offline demo. Built in the Pro suite and rolling out with Cohort 1: 42+ CMP presets, checkout funnels, PII and CAPI <code class="mono">event_id</code> dedup, Baseline Diff, white-label A4 PDFs, Hosted EU API, Remote MCP Server, and GitHub Action.
             </div>
           </details>
           <details class="faq-item">
-            <summary>What is the Early Access rollout schedule and refund policy?</summary>
+            <summary>How does Early Access onboarding and the 14-day refund policy work?</summary>
             <div class="faq-body">
-              We are onboarding agencies in small cohorts so every Founding team gets direct setup help on their real client CMPs. You pay <strong>$0 today</strong>. Once your batch opens and you choose to activate billing, every paid plan includes a <strong>14-day no-questions-asked money-back guarantee</strong> if it does not work reliably on your real storefronts.
+              You pay $0 today and enter no payment details. We onboard Founding agencies in small batches to verify real client CMPs directly. Once your cohort opens and you opt into live billing, every plan carries a 14-day money-back guarantee with no lock-in.
             </div>
           </details>
           <details class="faq-item">
-            <summary>Should we just wrap the free MIT CLI in our own script?</summary>
+            <summary>Why pay $49/mo instead of wrapping the free MIT CLI ourselves?</summary>
             <div class="faq-body">
-              If you only manage 1–2 sites on Cookiebot or OneTrust and just want pass/fail CI exit codes, <strong>yes — use the MIT Core CLI for free forever</strong>. Agency Pro exists for teams managing 5–50 client storefronts who would rather pay $49/mo than spend 15–25 engineering hours building and maintaining 42 CMPs, checkout journeys, PII/dedup checks, and client-facing white-label PDFs.
+              If you maintain 1–2 sites on Cookiebot or OneTrust and only need exit-code CI checks, use the free MIT CLI forever. Agency Pro saves the 15–25 engineering hours needed to build and maintain 42 CMPs, checkout journeys, PII/dedup rules, Baseline Diff, and client-facing white-label PDFs across 10–50 storefronts.
             </div>
           </details>
         </div>
@@ -564,7 +516,7 @@ curl -X POST https://api.consentspec.dev/v1/audits \
 
   <footer>
     <div class="container footer-row">
-      <span>ConsentSpec · Pure MIT Open-Source Core + Agency Pro Early Access</span>
+      <span>ConsentSpec — Open-source MIT Core CLI and Agency Pro Early Access</span>
       <span><a href="https://github.com/twtschi/consentspec" target="_blank" rel="noopener">github.com/twtschi/consentspec</a></span>
     </div>
   </footer>
@@ -573,7 +525,7 @@ curl -X POST https://api.consentspec.dev/v1/audits \
     <div class="modal">
       <button class="modal-close" type="button" id="modal-close" aria-label="Close">&times;</button>
       <h3 id="modal-title">Request Early Access</h3>
-      <p class="modal-sub" id="modal-sub">Early Access is opening in agency batches — no credit card required today. Tell us which integration matters most to lock Founding rates.</p>
+      <p class="modal-sub" id="modal-sub">Early Access opens in agency cohorts with no credit card required today. Tell us your top workflow priority to lock Founding rates.</p>
 
       <form id="waitlist-form">
         <input class="hp-field" type="text" name="_hp" tabindex="-1" autocomplete="off">
@@ -587,7 +539,7 @@ curl -X POST https://api.consentspec.dev/v1/audits \
         </div>
 
         <div class="field">
-          <label for="field-feature">Which Pro capability would make you pay?</label>
+          <label for="field-feature">Primary capability you need</label>
           <select id="field-feature" name="primary_feature">
             <option value="Hosted Audit API (EU Nodes) + MCP Server">Hosted Audit API (EU Nodes) + Remote MCP Server</option>
             <option value="42+ CMP Library + Whitelabel PDF Reports">42+ CMP Library + White-Label Client PDF Reports</option>
@@ -597,7 +549,7 @@ curl -X POST https://api.consentspec.dev/v1/audits \
         </div>
 
         <div class="field">
-          <label for="field-scale">Client domains / sites managed</label>
+          <label for="field-scale">Client domains managed</label>
           <select id="field-scale" name="scale">
             <option value="1-5 sites">1–5 sites</option>
             <option value="6-20 sites" selected>6–20 sites</option>
@@ -608,7 +560,7 @@ curl -X POST https://api.consentspec.dev/v1/audits \
 
         <div class="field">
           <label for="field-notes">CMPs or workflow notes (optional)</label>
-          <textarea id="field-notes" name="notes" rows="2" placeholder="e.g. Cookiebot + Usercentrics on Shopify Plus, need EU checks from GitHub Actions"></textarea>
+          <textarea id="field-notes" name="notes" rows="2" placeholder="e.g. Cookiebot + Usercentrics on Shopify Plus, EU GitHub Actions"></textarea>
         </div>
 
         <button class="btn btn-primary" type="submit" style="width:100%;" id="submit-btn">Join Early Access List</button>
